@@ -50,6 +50,7 @@ const NAV_ITEMS: NavItem[] = [
       { href: '/developpement-sur-mesure', label: 'Applications métier' },
       { href: '/applications-mobile-web', label: 'Applications mobile & web' },
       { href: '/accompagnement-ia', label: 'Accompagnement IA' },
+      { href: '/data-mask', label: 'Data-Mask, l\'IA sans les noms' },
     ],
   },
   {
