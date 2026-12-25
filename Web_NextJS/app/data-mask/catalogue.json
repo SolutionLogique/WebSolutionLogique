@@ -1,0 +1,389 @@
+{
+  "metiers": [
+    {
+      "id": "compta",
+      "nom": "Comptabilité",
+      "docs": [
+        {
+          "titre": "Facture d’achat",
+          "cle": "Facture d'achat"
+        },
+        {
+          "titre": "Certificat de salaire, Suisse (PDF)",
+          "cle": "09_Certificat_de_salaire_suisse.pdf",
+          "original": "09_Certificat_de_salaire_suisse.pdf",
+          "envoi": true
+        },
+        {
+          "titre": "Lettre de mission (PDF)",
+          "cle": "01_Lettre_de_mission.pdf",
+          "original": "01_Lettre_de_mission.pdf",
+          "envoi": true
+        },
+        {
+          "titre": "Relevé bancaire (PDF)",
+          "cle": "02_Releve_bancaire_octobre.pdf",
+          "original": "02_Releve_bancaire_octobre.pdf",
+          "envoi": true
+        },
+        {
+          "titre": "Balance et grand livre (Excel)",
+          "cle": "03_Balance_et_grand_livre.xlsx",
+          "original": "03_Balance_et_grand_livre.xlsx",
+          "envoi": true
+        },
+        {
+          "titre": "Mail du client avec ses pièces",
+          "cle": "04_Mail_client_pieces.eml",
+          "original": "04_Mail_client_pieces.eml"
+        },
+        {
+          "titre": "Note de frais scannée",
+          "cle": "05_Note_de_frais_scan.png",
+          "original": "05_Note_de_frais_scan.png",
+          "envoi": true
+        },
+        {
+          "titre": "Facture et relance fournisseur (PDF)",
+          "cle": "06_Facture_et_relance.pdf",
+          "original": "06_Facture_et_relance.pdf",
+          "envoi": true
+        },
+        {
+          "titre": "Bulletin de paie (PDF)",
+          "cle": "07_Bulletin_de_paie.pdf",
+          "original": "07_Bulletin_de_paie.pdf",
+          "envoi": true
+        },
+        {
+          "titre": "Échange avec l’Urssaf",
+          "cle": "08_Echange_Urssaf.txt",
+          "original": "08_Echange_Urssaf.txt"
+        }
+      ]
+    },
+    {
+      "id": "avocat",
+      "nom": "Avocat",
+      "docs": [
+        {
+          "titre": "Courrier d’avocat",
+          "cle": "Courrier d'avocat"
+        },
+        {
+          "titre": "Lettre d’avocate, Suisse (PDF)",
+          "cle": "09_Lettre_avocate_suisse.pdf",
+          "original": "09_Lettre_avocate_suisse.pdf",
+          "envoi": true
+        },
+        {
+          "titre": "Conclusions prud’hommes (Word)",
+          "cle": "01_Conclusions_CPH_Annecy_inaptitude.docx",
+          "original": "01_Conclusions_CPH_Annecy_inaptitude.docx",
+          "envoi": true
+        },
+        {
+          "titre": "Mail de divorce",
+          "cle": "02_Mail_cliente_divorce.eml",
+          "original": "02_Mail_cliente_divorce.eml"
+        },
+        {
+          "titre": "Bail commercial (PDF)",
+          "cle": "03_Bail_commercial_Annecy.pdf",
+          "original": "03_Bail_commercial_Annecy.pdf",
+          "envoi": true
+        },
+        {
+          "titre": "Mise en demeure scannée",
+          "cle": "04_Mise_en_demeure_scan.png",
+          "original": "04_Mise_en_demeure_scan.png",
+          "envoi": true
+        },
+        {
+          "titre": "Tableau du préjudice (Excel)",
+          "cle": "05_Tableau_prejudice_et_pieces.xlsx",
+          "original": "05_Tableau_prejudice_et_pieces.xlsx",
+          "envoi": true
+        },
+        {
+          "titre": "Compte rendu de rendez-vous",
+          "cle": "06_Compte_rendu_premier_rendez-vous.txt",
+          "original": "06_Compte_rendu_premier_rendez-vous.txt"
+        },
+        {
+          "titre": "Échange RH (mail)",
+          "cle": "07_Echange_RH.eml",
+          "original": "07_Echange_RH.eml"
+        },
+        {
+          "titre": "Relance et facture (PDF)",
+          "cle": "08_Relance_et_facture.pdf",
+          "original": "08_Relance_et_facture.pdf",
+          "envoi": true
+        }
+      ]
+    },
+    {
+      "id": "rh",
+      "nom": "Ressources humaines",
+      "docs": [
+        {
+          "titre": "Contrat de travail",
+          "cle": "Contrat de travail"
+        },
+        {
+          "titre": "Contrat de travail CDI (PDF)",
+          "cle": "01_Contrat_de_travail_CDI.pdf",
+          "original": "01_Contrat_de_travail_CDI.pdf",
+          "envoi": true
+        },
+        {
+          "titre": "Convocation à entretien préalable (PDF)",
+          "cle": "02_Convocation_entretien_prealable.pdf",
+          "original": "02_Convocation_entretien_prealable.pdf",
+          "envoi": true
+        },
+        {
+          "titre": "Rupture conventionnelle (PDF)",
+          "cle": "03_Convention_rupture_conventionnelle.pdf",
+          "original": "03_Convention_rupture_conventionnelle.pdf",
+          "envoi": true
+        },
+        {
+          "titre": "Arrêt de travail transmis par mail",
+          "cle": "04_Arret_de_travail_mail.eml",
+          "original": "04_Arret_de_travail_mail.eml"
+        },
+        {
+          "titre": "Attestation France Travail (PDF)",
+          "cle": "05_Attestation_employeur_France_Travail.pdf",
+          "original": "05_Attestation_employeur_France_Travail.pdf",
+          "envoi": true
+        },
+        {
+          "titre": "Registre du personnel (Excel)",
+          "cle": "06_Registre_du_personnel.xlsx",
+          "original": "06_Registre_du_personnel.xlsx",
+          "envoi": true
+        },
+        {
+          "titre": "Compte rendu d’entretien annuel",
+          "cle": "07_Compte_rendu_entretien_annuel.txt",
+          "original": "07_Compte_rendu_entretien_annuel.txt"
+        },
+        {
+          "titre": "Solde de tout compte scanné",
+          "cle": "08_Solde_de_tout_compte_scan.png",
+          "original": "08_Solde_de_tout_compte_scan.png",
+          "envoi": true
+        }
+      ]
+    },
+    {
+      "id": "immobilier",
+      "nom": "Immobilier",
+      "docs": [
+        {
+          "titre": "Mandat de vente exclusif (PDF)",
+          "cle": "01_Mandat_de_vente_exclusif.pdf",
+          "original": "01_Mandat_de_vente_exclusif.pdf",
+          "envoi": true
+        },
+        {
+          "titre": "État des lieux d’entrée scanné",
+          "cle": "02_Etat_des_lieux_entree_scan.png",
+          "original": "02_Etat_des_lieux_entree_scan.png",
+          "envoi": true
+        },
+        {
+          "titre": "Appel de fonds de copropriété (Excel)",
+          "cle": "03_Appel_de_fonds_copropriete.xlsx",
+          "original": "03_Appel_de_fonds_copropriete.xlsx",
+          "envoi": true
+        },
+        {
+          "titre": "Procès-verbal d’assemblée générale (PDF)",
+          "cle": "04_PV_assemblee_generale.pdf",
+          "original": "04_PV_assemblee_generale.pdf",
+          "envoi": true
+        },
+        {
+          "titre": "Mail d’un locataire (charges et fuite)",
+          "cle": "05_Mail_locataire_charges.eml",
+          "original": "05_Mail_locataire_charges.eml"
+        }
+      ]
+    },
+    {
+      "id": "btp",
+      "nom": "BTP",
+      "docs": [
+        {
+          "titre": "Devis de rénovation (PDF)",
+          "cle": "01_Devis_renovation.pdf",
+          "original": "01_Devis_renovation.pdf",
+          "envoi": true
+        },
+        {
+          "titre": "Situation de travaux (Excel)",
+          "cle": "02_Situation_de_travaux_n3.xlsx",
+          "original": "02_Situation_de_travaux_n3.xlsx",
+          "envoi": true
+        },
+        {
+          "titre": "Procès-verbal de réception (PDF)",
+          "cle": "03_PV_reception_travaux.pdf",
+          "original": "03_PV_reception_travaux.pdf",
+          "envoi": true
+        },
+        {
+          "titre": "Mail de réclamation après réception",
+          "cle": "04_Mail_reclamation_reserves.eml",
+          "original": "04_Mail_reclamation_reserves.eml"
+        },
+        {
+          "titre": "Attestation d’assurance décennale scannée",
+          "cle": "05_Attestation_assurance_decennale_scan.png",
+          "original": "05_Attestation_assurance_decennale_scan.png",
+          "envoi": true
+        }
+      ]
+    },
+    {
+      "id": "informatique",
+      "nom": "Informatique",
+      "docs": [
+        {
+          "titre": "Note d’intervention",
+          "cle": "Note d'intervention"
+        },
+        {
+          "titre": "Ticket informatique",
+          "cle": "Ticket informatique"
+        },
+        {
+          "titre": "Mail avec accès",
+          "cle": "Mail avec accès"
+        }
+      ]
+    }
+  ],
+  "types": {
+    "PERSONNE": {
+      "famille": "personnes",
+      "nom": "personne"
+    },
+    "SOCIETE": {
+      "famille": "societes",
+      "nom": "société"
+    },
+    "CLIENT": {
+      "famille": "societes",
+      "nom": "client"
+    },
+    "ADRESSE": {
+      "famille": "adresses",
+      "nom": "adresse"
+    },
+    "LIEU": {
+      "famille": "adresses",
+      "nom": "lieu"
+    },
+    "TEL": {
+      "famille": "tel",
+      "nom": "téléphone"
+    },
+    "EMAIL": {
+      "famille": "email",
+      "nom": "e-mail"
+    },
+    "IBAN": {
+      "famille": "banque",
+      "nom": "IBAN"
+    },
+    "SIRET": {
+      "famille": "banque",
+      "nom": "SIRET"
+    },
+    "TVA": {
+      "famille": "banque",
+      "nom": "n° de TVA"
+    },
+    "IP": {
+      "famille": "info",
+      "nom": "adresse IP"
+    },
+    "MAC": {
+      "famille": "info",
+      "nom": "adresse MAC"
+    },
+    "MACHINE": {
+      "famille": "info",
+      "nom": "nom de machine"
+    },
+    "IDENTIFIANT": {
+      "famille": "info",
+      "nom": "identifiant"
+    },
+    "MOT_DE_PASSE": {
+      "famille": "secret",
+      "nom": "mot de passe"
+    },
+    "CLE_LICENCE": {
+      "famille": "secret",
+      "nom": "clé de licence"
+    },
+    "LICENCE": {
+      "famille": "info",
+      "nom": "n° de licence"
+    },
+    "NUMERO_SERIE": {
+      "famille": "info",
+      "nom": "numéro de série"
+    },
+    "DATE_NAISSANCE": {
+      "famille": "personnes",
+      "nom": "date de naissance"
+    },
+    "NIR": {
+      "famille": "personnes",
+      "nom": "n° de sécurité sociale ou AVS"
+    },
+    "NUM_PROCEDURE": {
+      "famille": "personnes",
+      "nom": "n° de procédure"
+    },
+    "SITE": {
+      "famille": "email",
+      "nom": "site"
+    },
+    "MONTANT": {
+      "famille": "montant",
+      "nom": "somme"
+    },
+    "REFERENCE": {
+      "famille": "info",
+      "nom": "référence ou n° de pièce"
+    },
+    "PASSEPORT": {
+      "famille": "personnes",
+      "nom": "n° de passeport"
+    },
+    "ALLOCATAIRE": {
+      "famille": "personnes",
+      "nom": "n° d’allocataire"
+    },
+    "CADASTRE": {
+      "famille": "adresses",
+      "nom": "parcelle cadastrale"
+    },
+    "IMMATRICULATION": {
+      "famille": "personnes",
+      "nom": "plaque d’immatriculation"
+    },
+    "CONTRAT": {
+      "famille": "personnes",
+      "nom": "n° de contrat"
+    }
+  }
+}

@@ -27,6 +27,7 @@ Zone d'intervention : Annecy et son agglomération, le reste de la Haute-Savoie 
 - [Développement d'applications sur mesure](https://solution-logique.fr/developpement-sur-mesure/) : applications métier, intégrations entre logiciels (EBP, CRM, banque, boutique en ligne), états
 - [Applications mobile et web](https://solution-logique.fr/applications-mobile-web/) : applications terrain, portails et tableaux de bord reliés à EBP ou à l'ERP de l'entreprise
 - [Accompagnement IA](https://solution-logique.fr/accompagnement-ia/) : cas d'usage, formation des équipes, assistants reliés aux données de l'entreprise
+- [Data-Mask](https://solution-logique.fr/data-mask/) : remplace les noms, téléphones et IBAN par des étiquettes avant l'envoi à ChatGPT, Claude ou Copilot, puis remet les vrais noms ; serveur à Annecy, accès sur clé et sur devis
 
 ## Logiciels EBP
 

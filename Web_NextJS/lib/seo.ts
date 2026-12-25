@@ -211,6 +211,17 @@ export const PAGES: PageSite[] = [
     prioritePlan: 0.7,
   },
   {
+    chemin: "/data-mask",
+    titre: "Data-Mask, l'IA sans les noms",
+    description:
+      "Data-Mask remplace les noms, téléphones et IBAN de vos documents par des étiquettes avant ChatGPT, Claude ou Copilot, puis remet les vrais noms.",
+    libelle: "Data-Mask",
+    parent: "/sur-mesure",
+    service: { nom: "Data-Mask, masquage des données avant l'IA", type: "Pseudonymisation de documents pour l'IA" },
+    sources: ["app/data-mask"],
+    prioritePlan: 0.7,
+  },
+  {
     chemin: "/contact",
     titre: "Contact, nous joindre à Annecy",
     description:

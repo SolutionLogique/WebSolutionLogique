@@ -39,6 +39,7 @@ const LIENS = {
     { href: "/developpement-sur-mesure", label: "Développement sur-mesure" },
     { href: "/applications-mobile-web", label: "Applications mobile et web" },
     { href: "/accompagnement-ia", label: "Accompagnement IA" },
+    { href: "/data-mask", label: "Data-Mask" },
   ],
   formations: [
     { href: "/ebpcomptabilite#formation", label: "Formation Comptabilité" },

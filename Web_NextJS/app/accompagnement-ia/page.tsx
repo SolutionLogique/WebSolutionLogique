@@ -246,7 +246,7 @@ export default function AccompagnementIAPage() {
               04 50 64 02 33
             </Button>
           </div>
-          <LiensVoisins chemins={["/developpement-sur-mesure", "/applications-mobile-web", "/sur-mesure"]} />
+          <LiensVoisins chemins={["/data-mask", "/developpement-sur-mesure", "/applications-mobile-web", "/sur-mesure"]} />
         </div>
       </section>
     </>
