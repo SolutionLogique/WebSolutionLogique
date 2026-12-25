@@ -872,6 +872,222 @@ Oui. Nous formons vos collaborateurs sur leurs propres cas, avec leurs propres d
 
 Un échange suffit souvent à distinguer ce qui vaut le coup de ce qui n'est qu'un effet de mode.
 
+## Data-Mask
+
+Adresse : https://solution-logique.fr/data-mask/
+Remplace les noms, téléphones et IBAN par des étiquettes avant l'envoi à ChatGPT, Claude ou Copilot, puis remet les vrais noms ; serveur à Annecy, accès sur clé et sur devis.
+
+Sur clé et sur devis, 04 50 64 02 33
+
+### Faites travailler l’IA sur vos dossiers sans lui donner les noms
+
+Pour les avocats, les experts-comptables, les fiduciaires et les PME.
+
+Notre serveur d’Annecy remplace les noms, téléphones et IBAN par des étiquettes avant l’envoi à ChatGPT, Claude ou Copilot. Il ne garde ni votre texte, ni la liste des noms.
+
+Sur clé et sur devis, 04 50 64 02 33. J’ai déjà ma clé
+
+#### Votre texte
+
+Facture impayée de 4 383,00 €. Client : Ceyssat Agencement, Étienne Cohendet, 04 65 71 87 29. Virement attendu sur FR76 3000 4008 3100 0412 7986 519.
+
+Démonstration : rien n’est envoyé d’ici.
+
+#### Ce que l’IA reçoit
+
+Facture impayée de 4 383,00 €. Client : [SOCIETE_1], [PERSONNE_1], [TEL_1]. Virement attendu sur [IBAN_1].
+
+Relisez avant d’envoyer : un nom peut échapper à la détection.
+
+#### Sa réponse, sur votre écran
+
+Bonjour Étienne Cohendet, la facture de 4 383,00 € adressée à Ceyssat Agencement reste impayée. Merci de virer cette somme sur FR76 3000 4008 3100 0412 7986 519. Sans nouvelles, je vous appelle au 04 65 71 87 29.
+
+Réponse inventée pour l’exemple.
+
+#### Votre tiroir
+
+Seul votre ordinateur garde cette liste.
+
+- SOCIETE_1Ceyssat Agencementsociété
+- PERSONNE_1Étienne Cohendetpersonne
+- TEL_104 65 71 87 29téléphone
+- IBAN_1FR76 3000 4008 3100 0412 7986 519IBAN
+
+#### Rien ne part vers l’IA sans vous
+
+Vous pouvez relire chaque message avant l’envoi. Sur un site protégé, si notre serveur ne répond pas, l’envoi est bloqué.
+
+#### Votre texte n’est pas gardé
+
+Le serveur est dans nos locaux, à Annecy. Il oublie votre texte dès que la réponse est partie. Ce qui est gardé, et où
+
+#### On vient l’installer
+
+Sur Chrome, Edge et Firefox, avec une prise en main dans vos bureaux.
+
+#### Exemples par métier
+
+Quarante-deux documents inventés, masqués par notre serveur. Ils se lisent sans clé.
+
+Chargement de l’exemple…
+
+##### Ce que l’IA reçoit
+
+Le tableau continue à droite : faites-le défiler.
+
+##### Sa réponse
+
+Réponse inventée pour l’exemple. Les vrais noms sont remis par cette page, sur votre ordinateur, sans rien envoyer.
+
+##### Le tiroir de ce document
+
+Une même écriture garde la même étiquette dans tout le texte. Deux personnes du même nom de famille peuvent partager la même : relisez ces passages.
+
+Télécharger le document d’origine Refaire en direct avec ma clé
+
+#### En Suisse
+
+Data-Mask reconnaît aussi ces écritures suisses. Voyez-les masquées dans deux documents inventés : un certificat de salaire et une lettre d’avocate. Un numéro peut lui échapper : relisez.
+
+Le serveur est à Annecy, en France. Data-Mask réduit ce que vous transmettez à l’IA ; la loi suisse (nLPD) et votre secret professionnel restent à votre charge.
+
+Pour nous appeler : +33 4 50 64 02 33
+
+**N° AVS**
+
+756.4817.3059.23 [NIR_1] numéro AVS
+
+**IBAN CH**
+
+CH96 0099 9000 4173 8265 0 [IBAN_1]
+
+**Permis de séjour**
+
+041 738 265 [REFERENCE_1]
+
+**Plaque**
+
+VD 412 907 [IMMATRICULATION_1]
+
+**Case postale**
+
+case postale 412, 1001 Lausanne [ADRESSE_1]
+
+**Téléphone**
+
+021 555 04 18 [TEL_1]
+
+#### L’extension, directement dans ChatGPT, Claude ou Copilot
+
+Elle masque vos données dans la page du site d’IA. Collez votre message entier, comme d’habitude.
+
+Avant l’envoi, chaque donnée reconnue devient une étiquette. Un clic sur « Vrais noms » remet les vrais noms dans la réponse, sur votre ordinateur.
+
+Sur ordinateur, avec Chrome, Edge ou Firefox. Au téléphone, utilisez la plateforme, avec votre clé.
+
+Ce que l’extension envoie et garde : politique de confidentialité.
+
+Vous avez une clé ? Installer l’extension
+
+#### Sécurité : où vont vos données
+
+##### Où va votre texte
+
+**Chiffré jusqu’à notre serveur d’Annecy, qui remplace les noms. Vous relisez, puis vous envoyez le texte masqué à l’IA.**
+
+##### Vous écrivez
+
+Dans votre bureau
+
+Votre texte part, chiffré, vers le serveur de Solution Logique. Il passe par un relais en France qui transmet la connexion chiffrée sans pouvoir la lire.
+
+##### Les noms sont masqués
+
+Sur notre serveur, à Annecy
+
+Noms, sociétés, téléphones, adresses mail, IBAN… deviennent des étiquettes comme [PERSONNE_1]. Le serveur vous renvoie le texte masqué et la liste des étiquettes.
+
+##### Vous relisez et envoyez
+
+Dans votre bureau
+
+Un nom peut échapper au serveur : relisez. Vous copiez le texte masqué dans ChatGPT, Claude ou Copilot, ou l’extension l’insère à votre place.
+
+##### L’IA répond
+
+Sur le site d’IA
+
+L’IA n’a reçu que le texte masqué. Elle répond avec les étiquettes.
+
+##### Les vrais noms reviennent
+
+Dans votre bureau
+
+Les noms remplacés par une étiquette reviennent sur votre ordinateur, par la plateforme ou par l’extension.
+
+###### Ce que l’extension envoie
+
+Le texte que vous collez ou tapez dans un site d’IA couvert, les documents que vous y déposez et, avec « Dicter masqué », votre voix partent vers le serveur de Solution Logique pour être masqués ; seul le texte masqué part ensuite vers le site d’IA, jamais votre voix. L’extension envoie aussi au même serveur des signaux techniques sans aucun texte (pour chaque site d’IA : zone de saisie et bouton d’envoi reconnus ou non, nombre d’envois masqués), au plus une fois par quart d’heure, et tout de suite si un envoi est parti sans masquage, pour savoir vite quand un site change sa page. Une correction faite pour un seul message (« Cette fois ») y est notée par sa catégorie et la forme de la valeur (lettres remplacées par A ou a, chiffres par 9), jamais le mot. Partent aussi vers ce serveur les mots que vous classez « Toujours », le texte copié par le clic droit, et, pour « Joindre le fichier masqué », le document avec la liste des valeurs masquées. Une fois par jour au plus, une extension installée à la main demande le numéro de la dernière version. Rien n’est envoyé à un tiers : ni publicité, ni mesure d’audience.
+
+##### Ce qui est gardé
+
+**Sur notre serveur, ni texte ni document. Il garde un journal technique, la fiche de votre clé et vos listes de mots.**
+
+- Sur le serveur, ni votre texte, ni vos documents, ni la liste des étiquettes ne sont écrits sur le disque : ils sont oubliés dès que la réponse est partie.
+- Le serveur garde un journal technique sans texte (quelle clé, à quelle heure, quelle adresse du serveur, quelle taille, combien de temps), la fiche de votre clé et, si vous les utilisez, vos listes « Toujours masquer » et « Toujours en clair » (les mots y sont écrits en clair). Des corrections que vous faites, il garde la catégorie et la forme de la valeur (lettres remplacées par A ou a, chiffres par 9), jamais le mot.
+- Sur votre ordinateur, la plateforme garde la liste des étiquettes et votre clé le temps de l’onglet, puis les oublie. L’extension garde la liste des étiquettes 30 jours après son dernier usage ; le bouton « Effacer les étiquettes » de son panneau la vide tout de suite.
+
+Les étiquettes peuvent redevenir les vrais noms, sur votre ordinateur : au sens du RGPD, c’est de la pseudonymisation, pas une anonymisation définitive.
+
+##### Qui y a accès
+
+**Solution Logique administre le serveur. Vos textes n’y sont pas écrits : il n’y a rien à relire après coup.**
+
+Le serveur appartient à Solution Logique, qui l’administre. Vos textes et documents n’y sont pas écrits : il n’y a rien à relire après coup. Vos listes de mots, elles, sont lisibles par l’administrateur. Le relais en France ne voit qu’une connexion chiffrée, et le site d’IA ne reçoit que le texte masqué.
+
+###### Votre clé d’accès
+
+Elle est personnelle et prouve au serveur que la demande vient de vous : sans clé valable, il ne masque rien (les exemples de cette page restent visibles sans clé). Chaque clé a une limite d’usage par minute et par jour.
+
+Pour la couper, demandez-le à Solution Logique : elle est refusée dès la demande suivante. Vous pouvez aussi l’effacer du panneau de l’extension ; sur la plateforme, elle est oubliée à la fermeture de l’onglet.
+
+##### La limite à connaître
+
+**Aucun outil ne reconnaît tout : relisez. Et pour un texte sensible, collez-le au lieu de le taper.**
+
+Un site web voit ce que vous tapez au clavier, lettre par lettre, avant même l’envoi. L’extension masque le texte avant qu’il parte, mais elle ne peut pas empêcher la page de lire votre frappe. Pour un texte sensible, collez-le (Ctrl+V) : un collage est masqué avant que la page le voie. Vous pouvez aussi passer par le panneau de l’extension, ou par la plateforme.
+
+Tout le détail : politique de confidentialité de l’extension.
+
+#### Questions fréquentes
+
+**Comment installer l’extension ?**
+
+Sur un ordinateur, dans Firefox, Chrome ou Edge : ouvrez les étapes d’installation (environ 2 minutes, une seule fois), puis collez votre clé dans son panneau. Sur un ordinateur géré par Solution Logique, elle est déjà installée et réglée. Il n’y a pas d’extension pour téléphone : sur un téléphone, utilisez la plateforme.
+
+**À quoi sert la clé d’accès ?**
+
+Elle vous identifie auprès du serveur de Solution Logique : sans elle, rien n’est masqué. Vous la collez une fois dans le panneau de l’extension, ou sur la plateforme à chaque visite. Gardez-la pour vous ; si elle a été partagée par erreur, demandez à Solution Logique de la couper et de vous en donner une autre.
+
+**Sur quels sites d’IA l’extension fonctionne-t-elle ?**
+
+Claude, ChatGPT, Gemini, Copilot (y compris celui de Microsoft 365), Le Chat de Mistral, Perplexity, DeepSeek, Grok et Google AI Studio. Pour un autre site, le bouton « Protéger ce site » du panneau l’ajoute.
+
+**Est-ce que ça ralentit ?**
+
+Très peu : un texte court est masqué en moins d’une seconde, un document de quelques pages en une à quelques secondes. Si le serveur tarde, l’extension l’indique (« Masquage avant l’envoi… »). Sur un site protégé, s’il ne répond pas, l’envoi est bloqué. Ce n’est plus vrai si vous coupez la protection, ou si une pastille signale que la page n’est pas reconnue.
+
+**Que voit Solution Logique ?**
+
+Son serveur lit votre texte le temps de le masquer, puis l’oublie : ni votre texte ni la liste des étiquettes ne sont écrits sur son disque. Solution Logique garde ensuite le journal technique (quelle clé, quand, quelle taille, combien de temps), la fiche de votre clé et vos listes de mots si vous en avez enregistré. Les vrais noms remis dans les réponses de l’IA restent sur votre ordinateur.
+
+#### Voir Data-Mask sur vos propres documents
+
+Appelez-nous au 04 50 64 02 33 ou écrivez-nous. L’accès se fait sur clé et sur devis.
+
+Les exemples de cette page sont inventés.
+
 ## Logiciels EBP et formations
 
 Adresse : https://solution-logique.fr/logiciels/
