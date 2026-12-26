@@ -38,6 +38,17 @@ describe("page /data-mask/", () => {
     expect(note({ masque: "[TEL_1] et [TEL_1]", s: 0.25 }).compte).toBe("1 donnée masquée");
   });
 
+  test("le texte d'origine ecrit les noms et les sites comme le document", () => {
+    const lu = (cle: string) => {
+      const d = demos.demos[cle] as Demo & { courts?: number[] };
+      return remettre(d.masque, tableDe(d), d.courts ?? []).map((m) => m.valeur ?? m.texte).join("");
+    };
+    expect(lu("Courrier d'avocat")).toContain("Maître Margot Bousquet");
+    expect(lu("01_Mandat_de_vente_exclusif.pdf")).toContain("(M. Roguet)");
+    expect(lu("01_Mandat_de_vente_exclusif.pdf")).toContain("www.solandre-immobilier.fr");
+    expect(lu("01_Devis_renovation.pdf")).toContain("www.bouvarel-renovation.fr");
+  });
+
   /* Echec apres scripts/data-mask-exemples.js : recopier les nouvelles valeurs dans page.tsx */
   test("l'exemple et les ecritures suisses de la page sont ceux de demos.json, sans l'outil", () => {
     global.fetch = jest.fn(() => new Promise(() => {})) as unknown as typeof fetch;

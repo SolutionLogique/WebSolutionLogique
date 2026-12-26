@@ -40,7 +40,7 @@ export default function DataMask() {
       <div className="intro cadre">
         <h1>Faites travailler l’IA sur vos dossiers sans lui donner les noms</h1>
         <p className="pour">Pour les avocats, les experts-comptables, les fiduciaires et les PME.</p>
-        <p>Notre serveur d’Annecy remplace les noms, téléphones et IBAN par des étiquettes avant l’envoi à ChatGPT, Claude ou Copilot. <span className="plus">Il ne garde ni votre texte, ni la liste des noms.</span></p>
+        <p>Notre serveur d’Annecy remplace les noms, téléphones et IBAN par des étiquettes avant l’envoi à ChatGPT, Claude ou Copilot. <span className="plus">Il ne garde ni votre texte, ni la liste des étiquettes.</span></p>
         <p className="tel-tete">Sur clé et sur devis, <a href="tel:+33450640233">04 50 64 02 33</a>. <a href={`${PLATEFORME}/`}>J’ai déjà ma clé</a></p>
       </div>
 
@@ -88,7 +88,7 @@ export default function DataMask() {
 
       <div id="garanties" className="garanties cadre">
         <div>
-          <h2>Rien ne part vers l’IA sans vous</h2>
+          <h2>Aucun message ne part sans vous</h2>
           <p>Vous pouvez relire chaque message avant l’envoi. Sur un site protégé, si notre serveur ne répond pas, l’envoi est bloqué.</p>
         </div>
         <div>
@@ -211,7 +211,7 @@ export default function DataMask() {
               <details>
                 <summary>Lire le texte de la vidéo</summary>
                 <p>Vous voulez l’aide de l’IA, sans lui donner les noms de vos clients ? Collez votre texte, comme d’habitude. Avant l’envoi, Data-Mask repère le nom, la société, l’IBAN, le téléphone et le mail. Vous voyez ce qui va partir : chaque donnée reconnue est remplacée par une étiquette. Relisez avant l’envoi : un nom peut échapper à la détection. L’IA rédige sa réponse avec les étiquettes. Un clic sur « Vrais noms », et les vrais noms reviennent, sur votre ordinateur. Data-Mask, par Solution Logique, à Annecy.</p>
-                <p>Le site d’IA ne reçoit que le texte masqué. Aucun outil ne reconnaît tout : relisez avant d’envoyer.</p>
+                <p>Le message envoyé au site d’IA est masqué. Aucun outil ne reconnaît tout : relisez avant d’envoyer.</p>
               </details>
             </figcaption>
           </figure>
@@ -256,7 +256,7 @@ export default function DataMask() {
                   </svg>
                   <h3>L’IA répond</h3>
                   <p className="ou">Sur le site d’IA</p>
-                  <p>L’IA n’a reçu que le texte masqué. Elle répond avec les étiquettes.</p>
+                  <p>Le message qu’elle reçoit est masqué. Elle répond avec les étiquettes.</p>
                 </li>
                 <li>
                   <svg viewBox="0 0 44 44" aria-hidden="true" focusable="false">
@@ -276,7 +276,7 @@ export default function DataMask() {
             <div className="detail">
               <ul>
                 <li>Sur le serveur, ni votre texte, ni vos documents, ni la liste des étiquettes ne sont écrits sur le disque : ils sont oubliés dès que la réponse est partie.</li>
-                <li>Le serveur garde un journal technique sans texte (quelle clé, à quelle heure, quelle adresse du serveur, quelle taille, combien de temps), la fiche de votre clé et, si vous les utilisez, vos listes « Toujours masquer » et « Toujours en clair » (les mots y sont écrits en clair). Des corrections que vous faites, il garde la catégorie et la forme de la valeur (lettres remplacées par A ou a, chiffres par 9), jamais le mot.</li>
+                <li>Le serveur garde un journal technique sans texte (quelle clé, à quelle heure, quelle adresse du serveur, quelle taille, combien de temps), la fiche de votre clé et, si vous les utilisez, vos listes « Toujours masquer » et « Toujours en clair » (les mots y sont écrits en clair). Des corrections que vous faites, il garde la catégorie et la forme de la valeur (lettres remplacées par A ou a, chiffres par 9), jamais le mot. Les signaux techniques de l’extension sont gardés 14 jours, avec le nom lié à votre clé.</li>
                 <li>Sur votre ordinateur, la plateforme garde la liste des étiquettes et votre clé le temps de l’onglet, puis les oublie. L’extension garde la liste des étiquettes 30 jours après son dernier usage ; le bouton « Effacer les étiquettes » de son panneau la vide tout de suite.</li>
               </ul>
               <p>Les étiquettes peuvent redevenir les vrais noms, sur votre ordinateur : au sens du RGPD, c’est de la pseudonymisation, pas une anonymisation définitive.</p>
@@ -285,7 +285,7 @@ export default function DataMask() {
           <details className="point">
             <summary><h3>Qui y a accès</h3> <span>Solution Logique administre le serveur. Vos textes n’y sont pas écrits : il n’y a rien à relire après coup.</span></summary>
             <div className="detail">
-              <p>Le serveur appartient à Solution Logique, qui l’administre. Vos textes et documents n’y sont pas écrits : il n’y a rien à relire après coup. Vos listes de mots, elles, sont lisibles par l’administrateur. Le relais en France ne voit qu’une connexion chiffrée, et le site d’IA ne reçoit que le texte masqué.</p>
+              <p>Le serveur appartient à Solution Logique, qui l’administre. Vos textes et documents n’y sont pas écrits : il n’y a rien à relire après coup. Vos listes de mots, elles, sont lisibles par l’administrateur. Le relais en France ne voit qu’une connexion chiffrée, et le message envoyé au site d’IA est masqué. Ce que vous tapez au clavier, sa page peut le lire avant : voir « La limite à connaître ».</p>
               <h4>Votre clé d’accès</h4>
               <p>Elle est personnelle et prouve au serveur que la demande vient de vous : sans clé valable, il ne masque rien (les exemples de cette page restent visibles sans clé). Chaque clé a une limite d’usage par minute et par jour.</p>
               <p>Pour la couper, demandez-le à Solution Logique : elle est refusée dès la demande suivante. Vous pouvez aussi l’effacer du panneau de l’extension ; sur la plateforme, elle est oubliée à la fermeture de l’onglet.</p>
@@ -322,7 +322,7 @@ export default function DataMask() {
           </details>
           <details>
             <summary>Que voit Solution Logique ?</summary>
-            <p>Son serveur lit votre texte le temps de le masquer, puis l’oublie : ni votre texte ni la liste des étiquettes ne sont écrits sur son disque. Solution Logique garde ensuite le journal technique (quelle clé, quand, quelle taille, combien de temps), la fiche de votre clé et vos listes de mots si vous en avez enregistré. Les vrais noms remis dans les réponses de l’IA restent sur votre ordinateur.</p>
+            <p>Son serveur lit votre texte le temps de le masquer, puis l’oublie : ni votre texte ni la liste des étiquettes ne sont écrits sur son disque. Solution Logique garde ensuite le journal technique (quelle clé, quand, quelle taille, combien de temps), la fiche de votre clé, vos listes de mots si vous en avez enregistré, la forme de vos corrections et, pendant 14 jours, les signaux techniques de l’extension. Les vrais noms remis dans les réponses de l’IA restent sur votre ordinateur.</p>
           </details>
         </div>
       </section>
