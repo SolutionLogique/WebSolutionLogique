@@ -37,13 +37,29 @@ export function decouper(texte) {
   return morceaux;
 }
 
-/* Le meme texte avec les vrais noms : `valeur` sur chaque etiquette connue */
+/* « www.[SOCIETE_1].fr » : le document ecrit le domaine, pas la raison sociale */
+const domaine = (v) => v.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().replace(/[^a-z0-9]+/g, "-");
+
+/* « 1 970,00 € » ne se coupe pas en fin de ligne (meme nombre de signes) */
+const insecable = (t) => t.replace(/(\d) (?=\d{3}(?!\d))/g, "$1\u00a0").replace(/ (?=[€%])/g, "\u00a0");
+
+/* Le meme texte avec les vrais noms : `valeur` sur chaque etiquette connue.
+   Sans `courts` (la reponse de l'IA), le nom seul suit toujours une civilite.
+   Avec `courts` (le texte d'origine), seulement aux rangs ou le document
+   l'ecrit ainsi : voir scripts/data-mask-exemples.js. */
 /** @returns {{ texte: string, etiquette?: string, type?: string, valeur?: string }[]} */
-export function remettre(texte, table) {
+export function remettre(texte, table, courts) {
   let avant = "";
+  let rang = 0; // des civilites suivies d'une personne
   return decouper(texte).map((m) => {
     const e = m.etiquette && table.get(m.etiquette);
-    const rendu = e ? { ...m, valeur: e.nom && m.type === "PERSONNE" && CIVILITE.test(avant) ? e.nom : e.valeur } : m;
+    let rendu = m;
+    if (e) {
+      let { valeur } = e;
+      if (/www\.$/i.test(avant)) valeur = domaine(valeur);
+      else if (e.nom && m.type === "PERSONNE" && CIVILITE.test(avant) && (courts?.includes(rang++) ?? true)) valeur = e.nom;
+      rendu = { ...m, valeur };
+    }
     avant = m.texte;
     return rendu;
   });
@@ -62,15 +78,15 @@ function marque(classe, texte, etiquette) {
 /* Ce que l'IA recoit : les etiquettes */
 function rendreMasque(texte, cible) {
   cible.replaceChildren(
-    ...decouper(texte).map((m) => (m.etiquette ? marque(`e f-${famille(m.type)}`, m.texte, m.etiquette) : m.texte))
+    ...decouper(texte).map((m) => (m.etiquette ? marque(`e f-${famille(m.type)}`, m.texte, m.etiquette) : insecable(m.texte)))
   );
 }
 
 /* Ce que vous lisez : les vrais noms, colores par famille */
-function rendreRemis(texte, table, cible) {
+function rendreRemis(texte, table, cible, courts) {
   cible.replaceChildren(
-    ...remettre(texte, table).map((m) => {
-      if (!m.valeur) return m.texte;
+    ...remettre(texte, table, courts).map((m) => {
+      if (!m.valeur) return insecable(m.texte);
       const mark = marque(`remis f-${famille(m.type)}`, m.valeur, m.etiquette);
       mark.title = m.texte;
       return mark;
@@ -183,14 +199,16 @@ export function demarrer(racine) {
     const table = tableDe(d);
     $("demo-t-avant").textContent = item.envoi ? "Le texte lu dans le document" : "Le texte d’origine";
     if (d.tableau) {
-      $("demo-avant").replaceChildren(tableau(d.tableau.apercu, (c, td) => rendreRemis(c, table, td)));
+      $("demo-avant").replaceChildren(tableau(d.tableau.apercu, (c, td) => rendreRemis(c, table, td, [])));
       $("demo-apres").replaceChildren(tableau(d.tableau.apercu, rendreMasque));
     } else {
-      rendreRemis(d.masque, table, $("demo-avant"));
+      rendreRemis(d.masque, table, $("demo-avant"), d.courts ?? []);
       rendreMasque(d.masque, $("demo-apres"));
     }
     $("demo-avant").classList.toggle("tableur", !!d.tableau);
     $("demo-apres").classList.toggle("tableur", !!d.tableau);
+    // un nouveau document s'ouvre en haut, pas la ou le precedent avait ete lu
+    for (const x of [$("demo-avant"), $("demo-apres")]) x.scrollTo(0, 0);
     const fiches = remplirTiroir($("demo-legende"), table, d.masque);
     const reste = fiches.length - 4;
     $("demo-plus").textContent = reste > 1 ? `Voir les ${reste} autres étiquettes` : "Voir l’autre étiquette";
@@ -239,12 +257,16 @@ export function demarrer(racine) {
         }
       }, { signal: fin.signal });
     }
-    // un tableau plus large que sa boite : bord droit fondu et une phrase, jusqu'au bout du defilement
+    // un tableau plus large que sa boite : bord droit fondu et une phrase, jusqu'au bout du defilement ;
+    // un texte plus haut : bas fondu, sinon rien ne dit (au telephone surtout) que la boite defile
     const boites = [$("demo-avant"), $("demo-apres")];
     const suite = $("demo-suite");
     const voir = () => {
       const coupees = boites.map((b) => !!b.querySelector("table") && b.scrollWidth - b.clientWidth - b.scrollLeft > 4);
-      boites.forEach((b, i) => b.classList.toggle("a-suivre", coupees[i]));
+      boites.forEach((b, i) => {
+        b.classList.toggle("a-suivre", coupees[i]);
+        b.classList.toggle("a-descendre", !coupees[i] && b.scrollHeight - b.clientHeight - b.scrollTop > 4);
+      });
       suite.hidden = !coupees.includes(true);
     };
     const tailles = new ResizeObserver(voir);
@@ -360,7 +382,7 @@ export function demarrer(racine) {
       for (const b of $("v-choix").children) b.setAttribute("aria-pressed", String(b.textContent === v.nom));
       v.morceaux = decouper(v.masque).map((m) => {
         const e = v.table.get(m.etiquette);
-        if (!e) return [m.texte, document.createElement("span"), document.createElement("span")];
+        if (!e) return [insecable(m.texte), document.createElement("span"), document.createElement("span")];
         const f = `f-${famille(m.type)}`;
         return [e.valeur, marque(f, "", m.etiquette), marque(`e ${f}`, m.texte, m.etiquette)];
       });

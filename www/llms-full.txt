@@ -883,7 +883,7 @@ Sur clé et sur devis, 04 50 64 02 33
 
 Pour les avocats, les experts-comptables, les fiduciaires et les PME.
 
-Notre serveur d’Annecy remplace les noms, téléphones et IBAN par des étiquettes avant l’envoi à ChatGPT, Claude ou Copilot. Il ne garde ni votre texte, ni la liste des noms.
+Notre serveur d’Annecy remplace les noms, téléphones et IBAN par des étiquettes avant l’envoi à ChatGPT, Claude ou Copilot. Il ne garde ni votre texte, ni la liste des étiquettes.
 
 Sur clé et sur devis, 04 50 64 02 33. J’ai déjà ma clé
 
@@ -914,7 +914,7 @@ Seul votre ordinateur garde cette liste.
 - TEL_104 65 71 87 29téléphone
 - IBAN_1FR76 3000 4008 3100 0412 7986 519IBAN
 
-#### Rien ne part vers l’IA sans vous
+#### Aucun message ne part sans vous
 
 Vous pouvez relire chaque message avant l’envoi. Sur un site protégé, si notre serveur ne répond pas, l’envoi est bloqué.
 
@@ -1018,7 +1018,7 @@ Un nom peut échapper au serveur : relisez. Vous copiez le texte masqué dans Ch
 
 Sur le site d’IA
 
-L’IA n’a reçu que le texte masqué. Elle répond avec les étiquettes.
+Le message qu’elle reçoit est masqué. Elle répond avec les étiquettes.
 
 ##### Les vrais noms reviennent
 
@@ -1035,7 +1035,7 @@ Le texte que vous collez ou tapez dans un site d’IA couvert, les documents que
 **Sur notre serveur, ni texte ni document. Il garde un journal technique, la fiche de votre clé et vos listes de mots.**
 
 - Sur le serveur, ni votre texte, ni vos documents, ni la liste des étiquettes ne sont écrits sur le disque : ils sont oubliés dès que la réponse est partie.
-- Le serveur garde un journal technique sans texte (quelle clé, à quelle heure, quelle adresse du serveur, quelle taille, combien de temps), la fiche de votre clé et, si vous les utilisez, vos listes « Toujours masquer » et « Toujours en clair » (les mots y sont écrits en clair). Des corrections que vous faites, il garde la catégorie et la forme de la valeur (lettres remplacées par A ou a, chiffres par 9), jamais le mot.
+- Le serveur garde un journal technique sans texte (quelle clé, à quelle heure, quelle adresse du serveur, quelle taille, combien de temps), la fiche de votre clé et, si vous les utilisez, vos listes « Toujours masquer » et « Toujours en clair » (les mots y sont écrits en clair). Des corrections que vous faites, il garde la catégorie et la forme de la valeur (lettres remplacées par A ou a, chiffres par 9), jamais le mot. Les signaux techniques de l’extension sont gardés 14 jours, avec le nom lié à votre clé.
 - Sur votre ordinateur, la plateforme garde la liste des étiquettes et votre clé le temps de l’onglet, puis les oublie. L’extension garde la liste des étiquettes 30 jours après son dernier usage ; le bouton « Effacer les étiquettes » de son panneau la vide tout de suite.
 
 Les étiquettes peuvent redevenir les vrais noms, sur votre ordinateur : au sens du RGPD, c’est de la pseudonymisation, pas une anonymisation définitive.
@@ -1044,7 +1044,7 @@ Les étiquettes peuvent redevenir les vrais noms, sur votre ordinateur : au sens
 
 **Solution Logique administre le serveur. Vos textes n’y sont pas écrits : il n’y a rien à relire après coup.**
 
-Le serveur appartient à Solution Logique, qui l’administre. Vos textes et documents n’y sont pas écrits : il n’y a rien à relire après coup. Vos listes de mots, elles, sont lisibles par l’administrateur. Le relais en France ne voit qu’une connexion chiffrée, et le site d’IA ne reçoit que le texte masqué.
+Le serveur appartient à Solution Logique, qui l’administre. Vos textes et documents n’y sont pas écrits : il n’y a rien à relire après coup. Vos listes de mots, elles, sont lisibles par l’administrateur. Le relais en France ne voit qu’une connexion chiffrée, et le message envoyé au site d’IA est masqué. Ce que vous tapez au clavier, sa page peut le lire avant : voir « La limite à connaître ».
 
 ###### Votre clé d’accès
 
@@ -1080,7 +1080,7 @@ Très peu : un texte court est masqué en moins d’une seconde, un document de 
 
 **Que voit Solution Logique ?**
 
-Son serveur lit votre texte le temps de le masquer, puis l’oublie : ni votre texte ni la liste des étiquettes ne sont écrits sur son disque. Solution Logique garde ensuite le journal technique (quelle clé, quand, quelle taille, combien de temps), la fiche de votre clé et vos listes de mots si vous en avez enregistré. Les vrais noms remis dans les réponses de l’IA restent sur votre ordinateur.
+Son serveur lit votre texte le temps de le masquer, puis l’oublie : ni votre texte ni la liste des étiquettes ne sont écrits sur son disque. Solution Logique garde ensuite le journal technique (quelle clé, quand, quelle taille, combien de temps), la fiche de votre clé, vos listes de mots si vous en avez enregistré, la forme de vos corrections et, pendant 14 jours, les signaux techniques de l’extension. Les vrais noms remis dans les réponses de l’IA restent sur votre ordinateur.
 
 #### Voir Data-Mask sur vos propres documents
 

@@ -178,6 +178,7 @@
   .tableur th { position: sticky; top: 0; background: var(--carte); font-weight: 650; }
   .recu.tableur th { background: var(--brume); }
   .a-suivre { -webkit-mask-image: linear-gradient(to left, transparent, #000 4rem); mask-image: linear-gradient(to left, transparent, #000 4rem); }
+  .a-descendre { -webkit-mask-image: linear-gradient(to top, transparent, #000 3rem); mask-image: linear-gradient(to top, transparent, #000 3rem); }
 
   /* En Suisse : chaque ecriture et son etiquette */
   .suisse, .navigateur, .securite, .faq { padding-block: clamp(2.5rem, 5vw, 4.5rem) 0; }
