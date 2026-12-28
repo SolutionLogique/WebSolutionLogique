@@ -1,6 +1,6 @@
 # Solution Logique
 
-> Solution Logique (SAS, RCS Annecy 379 868 540, créée en 1990) est une société de services informatiques installée à Pringy, sur la commune d'Annecy (Haute-Savoie). Elle fournit, installe, maintient et sécurise l'informatique des PME, TPE et collectivités, le plus souvent sous contrat de maintenance : postes et serveurs, réseau, sécurité, téléphonie IP et accès internet, Microsoft 365, sauvegarde, avec une assistance à distance par télémaintenance et des interlocuteurs locaux, les mêmes d'une intervention à l'autre. Elle développe aussi des applications sur mesure (applications métier, mobiles et web, intégrations entre logiciels) et accompagne les entreprises dans l'usage de l'intelligence artificielle. Elle vend, installe et forme enfin aux logiciels de gestion EBP (Comptabilité, Gestion commerciale, Bâtiment).
+> Solution Logique (SAS, RCS Annecy 379 868 540, créée en 1990) est une société de services informatiques installée à Pringy, sur la commune d'Annecy (Haute-Savoie). Elle fournit, installe, maintient et sécurise l'informatique des PME, TPE et collectivités, le plus souvent sous contrat de maintenance : postes et serveurs, réseau, sécurité, téléphonie IP et accès internet, Microsoft 365, sauvegarde, avec une assistance à distance par télémaintenance et une équipe locale. Elle développe aussi des applications sur mesure (applications métier, mobiles et web, intégrations entre logiciels) et accompagne les entreprises dans l'usage de l'intelligence artificielle. Elle vend, installe et forme enfin aux logiciels de gestion EBP (Comptabilité, Gestion commerciale, Bâtiment).
 
 Coordonnées :
 
@@ -49,7 +49,7 @@ Optimisez vos performances avec des solutions informatiques fiables et sécuris�
 
 Restez connectés grâce à nos solutions télécom innovantes et performantes.
 
-##### Téléphonie fixe et mobile
+##### Téléphonie d'entreprise
 
 - Téléphonie IP
 - Trunk SIP
@@ -57,8 +57,8 @@ Restez connectés grâce à nos solutions télécom innovantes et performantes.
 
 ##### Connectivité
 
-- Interconnexion
-- Accès à Internet
+- Interconnexion de sites
+- Accès à internet (fibre, 4G)
 - Accès sans fil (Wi-Fi)
 
 #### Sécurité
@@ -75,7 +75,7 @@ Protégez vos données et votre réseau avec nos solutions de sécurité avancé
 
 Solution Logique accompagne les PME, TPE et collectivités de Haute-Savoie depuis 1990 : infrastructure et postes de travail, hébergement et sauvegardes, téléphonie et réseaux, sécurité. Nos bureaux sont à Pringy, sur la commune d'Annecy.
 
-Nous intervenons dans vos locaux en Haute-Savoie et dans le bassin annécien, et à distance par télémaintenance. Vos interlocuteurs restent les mêmes d'une intervention à l'autre, et le support répond du lundi au vendredi, de 8 h 30 à 12 h et de 14 h à 17 h 30.
+Nous intervenons dans vos locaux en Haute-Savoie et dans le bassin annécien, et à distance par télémaintenance. Une même équipe suit l'ensemble, et le support répond du lundi au vendredi, de 8 h 30 à 12 h et de 14 h à 17 h 30.
 
 #### Questions fréquentes
 
@@ -87,9 +87,9 @@ Solution Logique fournit, installe et maintient l'informatique des entreprises :
 
 Pour les PME, les TPE et les collectivités, à Annecy, en Haute-Savoie et en Savoie.
 
-**Aurons-nous toujours le même interlocuteur ?**
+**Qui intervient chez nous ?**
 
-Oui. Vos interlocuteurs sont les mêmes d'une intervention à l'autre : une équipe basée à Pringy, à Annecy, qui connaît votre installation.
+Les techniciens de Solution Logique, basés à Pringy, sur la commune d'Annecy. Ce n'est pas toujours la même personne, mais vos demandes et leur historique sont suivis dans un même outil, partagé par l'équipe.
 
 **Intervenez-vous sur place ou à distance ?**
 
@@ -116,47 +116,47 @@ Des solutions complètes pour accompagner votre transformation digitale
 
 ##### Infrastructure IT
 
-Solutions complètes pour votre infrastructure informatique avec du matériel performant et des serveurs haute disponibilité.
+Serveurs, stockage, réseau et liaisons entre sites : votre infrastructure fournie, installée et maintenue.
 
-- Matériel informatique dernière génération
-- Serveurs haute performance et stockage sécurisé
+- Matériel informatique fourni et installé
+- Serveurs et stockage en réseau (NAS)
 - Interconnexion de sites multiples
-- Virtualisation avancée des infrastructures
-- Monitoring et supervision 24/7
+- Virtualisation de serveurs
+- Supervision des serveurs et des postes
 
 ##### Environnement Utilisateur
 
 Un environnement de travail optimisé et sécurisé pour vos équipes avec des outils collaboratifs modernes.
 
 - Configuration et optimisation des postes de travail
-- Protection antivirus et anti-malware avancée
+- Protection antivirus des postes
 - Gestion centralisée des accès et authentification
-- Outils de collaboration moderne (Teams, Slack, etc.)
-- Support et maintenance proactive
+- Microsoft 365 et Teams
+- Support et maintenance sous contrat
 
 ##### Hébergement & Cloud
 
-Solutions cloud complètes avec sauvegarde automatique et hébergement web professionnel haute performance.
+Sauvegarde externalisée, hébergement de sites web et messagerie professionnelle.
 
-- Sauvegarde automatique externalisée dans le cloud
-- Solutions de sauvegarde locale pour récupération rapide
-- Hébergement web haute performance et disponibilité
-- Messagerie professionnelle complète et sécurisée
-- Stockage cloud évolutif accessible partout
+- Sauvegarde externalisée
+- Sauvegarde dans vos locaux
+- Hébergement et maintenance de sites web
+- Messagerie professionnelle
+- Stockage en ligne avec Microsoft 365
 
 ##### Infrastructure IT
 
-Solutions complètes pour votre infrastructure informatique avec du matériel performant et des serveurs haute disponibilité.
+Serveurs, stockage, réseau et liaisons entre sites : votre infrastructure fournie, installée et maintenue.
 
-##### Nos partenaires technologiques
+##### Marques que nous installons
 
-Nous travaillons avec les leaders du marché
+Postes, serveurs, impression et téléphonie
 
 #### Votre informatique suivie depuis Annecy
 
 Postes de travail, serveurs, sauvegardes, hébergement : Solution Logique fournit, installe et maintient l'informatique des entreprises de Haute-Savoie depuis ses bureaux de Pringy, à Annecy. Nous intervenons dans vos locaux en Haute-Savoie et dans le bassin annécien, et réglons à distance ce qui peut l'être par télémaintenance.
 
-Vos interlocuteurs sont les mêmes d'une intervention à l'autre.
+Une même équipe suit votre matériel, votre réseau et vos sauvegardes.
 
 #### Questions fréquentes
 
@@ -174,12 +174,12 @@ Du lundi au vendredi, de 8 h 30 à 12 h et de 14 h à 17 h 30, au 04 50 64 02 33
 
 #### Prêt à transformer votre IT ?
 
-Contactez nos experts pour une consultation gratuite et découvrez comment optimiser votre infrastructure.
+Parlez-nous de vos postes, de vos serveurs et de votre réseau : nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
 
 ## Sécurité informatique
 
 Adresse : https://solution-logique.fr/securite/
-Pare-feu, protection des données, antivirus, surveillance.
+Pare-feu, antivirus, antispam, VPN, sauvegardes, supervision.
 
 ### Solutions de sécurité
 
@@ -187,7 +187,7 @@ Protégez votre entreprise contre les cybermenaces avec nos solutions de sécuri
 
 #### Menaces courantes
 
-Nous vous protégeons contre les principales cybermenaces
+Les risques que nos solutions aident à réduire
 
 ##### Ransomware
 
@@ -207,79 +207,75 @@ Prévention des accès non autorisés
 
 #### Nos solutions de sécurité
 
-Une approche multicouche pour une protection complète
+Plusieurs protections qui se complètent
 
-##### Pare-feu NGFW
+##### Pare-feu
 
-Protection réseau avancée avec inspection approfondie des paquets
+Fourniture, installation et maintenance sous contrat du pare-feu de votre réseau
 
-##### SIEM/SOC
+##### Supervision
 
-Surveillance et analyse des événements de sécurité en temps réel
+Alertes sur les postes et serveurs suivis : disque presque plein, sauvegarde arrêtée, appareil hors ligne
 
-##### Chiffrement
+##### VPN
 
-Protection des données en transit et au repos
+Accès à distance et liaisons chiffrées entre vos sites
 
-##### Antivirus Pro
+##### Antivirus
 
-Protection endpoint avancée contre les malwares
+Antivirus installé et renouvelé sur vos postes et vos serveurs
 
-##### DLP
+##### Antispam
 
-Prévention de la fuite de données sensibles
+Filtrage des courriels indésirables et des tentatives d'hameçonnage
 
 ##### Sauvegarde
 
-Solutions de sauvegarde et récupération sécurisées
+Sauvegardes dans vos locaux et externalisées, suivies sous contrat
 
 ##### Sécurité de l'Infrastructure
 
-Protection complète de votre infrastructure IT contre les menaces internes et externes avec des solutions de pointe.
+Pare-feu, antivirus et supervision pour protéger vos serveurs, vos postes et votre accès à internet.
 
-- Pare-feu nouvelle génération (NGFW)
-- Protection contre les intrusions (IPS/IDS)
-- Sécurisation des serveurs et postes
-- Monitoring de sécurité 24/7
-- Audits de sécurité réguliers
+- Pare-feu fourni, installé et maintenu
+- Antivirus des serveurs et des postes
+- Supervision des serveurs et des postes
+- Mises à jour des systèmes et des logiciels
+- Audit de sécurité sur demande
 
 ##### Sécurité du Réseau
 
-Sécurisation avancée de vos réseaux avec segmentation, filtrage et surveillance en temps réel des flux de données.
+Sécurisation de vos réseaux : segmentation, filtrage, liaisons VPN et Wi-Fi d'entreprise.
 
-- Segmentation réseau avancée
+- Segmentation du réseau
 - VPN sécurisés site à site
 - Filtrage web et contrôle d'accès
 - WiFi d'entreprise sécurisé
-- Analyse comportementale du trafic
+- Maintenance du pare-feu sous contrat
 
 ##### Sécurité des Données
 
-Protection et chiffrement de vos données sensibles avec sauvegarde sécurisée et plan de continuité d'activité.
+Sauvegarde de vos données, dans vos locaux et à l'extérieur, et gestion des droits d'accès à vos dossiers.
 
-- Chiffrement des données sensibles
-- Sauvegarde sécurisée externalisée
-- Plan de reprise d'activité (PRA)
-- Contrôle des accès granulaire
-- Archivage sécurisé long terme
+- Sauvegarde dans vos locaux
+- Sauvegarde externalisée
+- Suivi des sauvegardes sous contrat
+- Restauration de fichiers
+- Gestion des droits d'accès aux dossiers
 
 ##### Sécurité de l'Infrastructure
 
-Protection complète de votre infrastructure IT contre les menaces internes et externes avec des solutions de pointe.
-
-##### Nos partenaires sécurité
-
-Nous collaborons avec les leaders de la cybersécurité
+Pare-feu, antivirus et supervision pour protéger vos serveurs, vos postes et votre accès à internet.
 
 #### Sécurité informatique pour les PME de Haute-Savoie
 
-Pare-feu, sauvegardes, antivirus, surveillance du réseau : Solution Logique sécurise l'informatique des PME, TPE et collectivités de Haute-Savoie depuis Annecy. Quand une vérification plus poussée s'impose, notre audit de cybersécurité se déroule sur site, avec vos équipes informées.
+Pare-feu, antivirus, antispam, sauvegardes, supervision des postes et des serveurs : Solution Logique sécurise l'informatique des PME, TPE et collectivités de Haute-Savoie depuis Annecy. Quand une vérification plus poussée s'impose, notre audit de cybersécurité se déroule sur site, avec vos équipes informées.
 
 #### Questions fréquentes
 
 **Que couvre la sécurité informatique chez Solution Logique ?**
 
-Le pare-feu, l'antivirus, les sauvegardes, la protection des données et la surveillance du réseau des PME, TPE et collectivités que nous suivons.
+Le pare-feu, l'antivirus, l'antispam, les sauvegardes et la supervision des postes et des serveurs des PME, TPE et collectivités que nous suivons.
 
 **Proposez-vous un audit de cybersécurité ?**
 
@@ -287,12 +283,12 @@ Oui : tests d'intrusion externe, applicatif et interne, sous mandat écrit et su
 
 #### Sécurisez votre entreprise
 
-Bénéficiez d'un diagnostic gratuit et découvrez les vulnérabilités de votre infrastructure avant qu'il ne soit trop tard.
+Parlez-nous de votre pare-feu, de votre antivirus et de vos sauvegardes : nous vous dirons ce qui mérite d'être renforcé, et dans quel ordre.
 
 ## Téléphonie IP et réseaux
 
 Adresse : https://solution-logique.fr/telecom/
-Téléphonie fixe et mobile, trunk SIP, liaisons entre sites.
+Téléphonie IP, trunk SIP, accès internet, liaisons entre sites.
 
 ### Solutions télécom
 
@@ -308,15 +304,15 @@ Système téléphonique moderne basé sur IP avec fonctionnalités avancées
 
 ##### Trunk SIP
 
-Liaisons SIP professionnelles pour optimiser vos communications
+Vos lignes téléphoniques par internet, avec vos numéros
 
 ##### Softphone
 
-Applications mobiles pour téléphoner depuis n'importe où
+Téléphoner avec le numéro de l'entreprise depuis un ordinateur ou un mobile
 
-##### 4G/5G Pro
+##### Accès 4G
 
-Forfaits mobiles professionnels avec data illimitée
+Accès internet par le réseau mobile, en principal ou en secours
 
 ##### Interconnexion
 
@@ -324,61 +320,61 @@ Liaison sécurisée entre vos différents sites d'entreprise
 
 ##### WiFi Pro
 
-Réseaux sans fil professionnels haute performance et sécurisés
+Bornes Wi-Fi professionnelles, installées et maintenues
 
-##### Téléphonie fixe et mobile
+##### Téléphonie d'entreprise
 
 Solutions complètes de téléphonie moderne pour optimiser vos communications d'entreprise avec la technologie IP.
 
 - Téléphonie IP moderne et évolutive
-- Trunks SIP haute qualité
-- Applications softphone mobiles
-- Forfaits 4G et 5G professionnels
+- Trunks SIP
+- Softphone sur ordinateur et sur mobile
+- Maintenance de la téléphonie sous contrat
 - Solutions multi-sites intégrées
 
 ##### Connectivité et réseaux
 
-Infrastructure réseau professionnelle pour assurer une connectivité optimale et sécurisée entre tous vos sites.
+Accès internet, Wi-Fi et liaisons entre vos sites, installés et maintenus.
 
 - Interconnexion de sites sécurisée
-- Accès Internet haute performance
+- Accès internet par fibre
 - Réseaux WiFi professionnels
-- Fibre optique et SDSL
-- Redondance et haute disponibilité
+- Accès internet 4G, en principal ou en secours
+- Matériel réseau installé et maintenu
 
-##### Téléphonie fixe et mobile
+##### Téléphonie d'entreprise
 
 Solutions complètes de téléphonie moderne pour optimiser vos communications d'entreprise avec la technologie IP.
 
-##### Nos partenaires opérateurs
+##### Les opérateurs de vos accès internet
 
-Nous collaborons avec les meilleurs opérateurs français
+Le lien dépend de votre adresse : nous l'installons sur l'un de ces réseaux
 
-Fibre et solutions mobiles
+Fibre et 4G
 
-Connectivité entreprise
+Fibre
 
-Réseaux et téléphonie
+Fibre
 
-Solutions économiques
+Fibre
 
 #### Téléphonie d'entreprise en Haute-Savoie
 
-Pour les entreprises d'Annecy et de Haute-Savoie, Solution Logique met en place la téléphonie IP, les trunks SIP, les softphones et les liaisons entre sites. Le même interlocuteur suit votre réseau, vos postes et votre téléphonie.
+Pour les entreprises d'Annecy et de Haute-Savoie, Solution Logique met en place la téléphonie IP, les trunks SIP, les softphones et les liaisons entre sites. La même équipe suit votre réseau, vos postes et votre téléphonie.
 
 #### Questions fréquentes
 
 **Que mettez-vous en place en téléphonie ?**
 
-La téléphonie IP de l'entreprise, fixe et mobile : trunks SIP, softphones et liaisons entre vos sites.
+La téléphonie IP de l'entreprise : postes fixes, softphones sur ordinateur et sur mobile, trunks SIP et liaisons entre vos sites.
 
 **Le même prestataire peut-il suivre l'informatique et la téléphonie ?**
 
-Oui. Chez Solution Logique, le même interlocuteur suit votre réseau, vos postes de travail et votre téléphonie.
+Oui. Chez Solution Logique, la même équipe suit votre réseau, vos postes de travail et votre téléphonie.
 
 #### Optimisez vos communications
 
-Contactez nos experts télécom pour un diagnostic gratuit et découvrez comment réduire vos coûts tout en améliorant vos communications.
+Contactez-nous pour faire le point sur vos lignes, vos numéros et vos accès internet.
 
 ## Télémaintenance
 
@@ -517,7 +513,7 @@ Une fois les corrections faites, nous vérifions qu'elles ferment réellement le
 
 #### Un audit mené sur place, en Haute-Savoie
 
-Solution Logique réalise ses audits de sécurité et tests d'intrusion pour les entreprises d'Annecy et de Haute-Savoie. Le test interne se déroule dans vos locaux, avec vos équipes informées, sous mandat écrit et sur un périmètre défini à l'avance.
+Solution Logique propose des audits de sécurité et des tests d'intrusion aux entreprises d'Annecy et de Haute-Savoie. Le test interne se déroule dans vos locaux, avec vos équipes informées, sous mandat écrit et sur un périmètre défini à l'avance.
 
 #### Questions fréquentes
 
@@ -635,7 +631,7 @@ Formation des utilisateurs, corrections et évolutions dans la durée.
 
 #### Développement sur mesure, en Haute-Savoie
 
-Nous développons pour les entreprises d'Annecy et de Haute-Savoie : applications métier, intégrations entre logiciels, états sur-mesure, reliés au logiciel de gestion qu'elles utilisent déjà, EBP ou un autre. Vous gardez le même interlocuteur pour le logiciel standard et pour ce qui le complète.
+Nous développons pour les entreprises d'Annecy et de Haute-Savoie : applications métier, intégrations entre logiciels, états sur-mesure, reliés au logiciel de gestion qu'elles utilisent déjà, EBP ou un autre. Vous gardez le même prestataire pour le logiciel standard et pour ce qui le complète.
 
 #### Questions fréquentes
 
@@ -702,7 +698,7 @@ Les techniciens consultent leur planning, la fiche client et l'historique sur le
 
 ##### Plateforme de planning de garde
 
-Plusieurs centaines de praticiens consultent leurs gardes, confirment leur présence et échangent leurs créneaux entre eux, avec une carte publique pour les patients.
+Plusieurs centaines de praticiens y sont inscrits : ils peuvent consulter leurs gardes, confirmer leur présence et échanger leurs créneaux entre eux. Une carte publique informe les patients.
 
 - Application web responsive
 - Import des fichiers existants
@@ -738,7 +734,7 @@ Ce qu'il sait exposer, ce qu'il faut synchroniser, ce qui doit rester en lecture
 
 ##### On livre un premier écran
 
-Un parcours utile en quelques semaines, testé par vos équipes avant d'aller plus loin.
+Un premier parcours utile, testé par vos équipes avant d'aller plus loin.
 
 ##### On fait évoluer
 
@@ -764,7 +760,7 @@ Oui. Sur un chantier ou en sous-sol, elle continue de fonctionner et se synchron
 
 **Quand verrons-nous une première version ?**
 
-Un premier parcours utile est livré en quelques semaines, et vos équipes le testent avant d'aller plus loin.
+Nous livrons d'abord un premier parcours utile, que vos équipes testent avant d'aller plus loin. Le délai est fixé avec vous avant de commencer.
 
 #### Dites-nous où vos équipes perdent l'information
 
@@ -821,7 +817,7 @@ Accès en lecture seule : il consulte, il ne modifie rien.
 
 Les appels téléphoniques sont transcrits, résumés et rangés sur la fiche du client. Plus besoin de reprendre ses notes pour savoir ce qui a été dit.
 
-Transcription effectuée sur nos serveurs, pas chez un tiers.
+La transcription se fait sur nos serveurs ; le résumé est écrit par un modèle d'IA en ligne.
 
 ##### Des anomalies repérées dans la facturation
 
@@ -1106,46 +1102,46 @@ Choisissez la solution adaptée à votre secteur d'activité
 Optimisez la gestion de votre trésorerie et analysez la santé financière de votre entreprise avec nos logiciels de comptabilité professionnels.
 
 - Saisie comptable simplifiée
-- Déclarations fiscales automatiques
-- Tableaux de bord en temps réel
-- Synchronisation bancaire
-- Sauvegarde cloud sécurisée
+- Déclaration de TVA
+- Tableau de bord
+- Import automatique des relevés bancaires
+- Rapprochement bancaire
 
 ##### EBP Gestion Commerciale
 
 Gérez tous les aspects commerciaux de votre entreprise et gagnez en efficacité avec nos solutions de gestion commerciale intégrées.
 
 - Gestion des devis et factures
-- Suivi des stocks en temps réel
-- CRM intégré
-- Statistiques commerciales avancées
-- Mobile et multi-sites
+- Mouvements de stock et inventaire
+- Relances clients
+- Statistiques commerciales
+- Transfert vers EBP Comptabilité
 
 ##### EBP Bâtiment
 
 Optimisez la rentabilité de vos chantiers, chiffrez et facturez efficacement. Gagnez un temps précieux pour vous consacrer à votre cœur de métier.
 
-- Devis et métrés automatisés
-- Suivi de chantiers en temps réel
-- Gestion des sous-traitants
-- Planning et ressources
-- Facturation intégrée
+- Devis et calcul de métrés
+- Situations de travaux
+- Suivi financier des chantiers (dès PRO)
+- Planning des chantiers (dès PRO)
+- Gestion de la sous-traitance (dès PRO)
 
 ##### Pourquoi choisir EBP ?
 
-Leader français du logiciel de gestion pour PME depuis plus de 35 ans
+Éditeur français de logiciels de gestion pour TPE et PME depuis 1984
 
-###### Sécurisé
+###### Sauvegarde
 
-Données protégées et sauvegardées
+Outil de sauvegarde et de restauration inclus
 
-###### Support expert
+###### Accompagnement
 
-Accompagnement personnalisé
+Installation, paramétrage et formation par nos soins
 
-###### Certifié
+###### Loi anti-fraude à la TVA
 
-Conforme aux normes françaises
+Attestation éditée depuis les logiciels de gestion
 
 ###### Intuitif
 
@@ -1153,7 +1149,7 @@ Interface simple et moderne
 
 Plus de 500 entreprises accompagnées
 
-#### Votre partenaire EBP à Annecy
+#### Votre revendeur EBP à Annecy
 
 Revendeur et intégrateur EBP à Annecy, Solution Logique présente les logiciels EBP Comptabilité, Gestion Commerciale et Bâtiment, les installe, les paramètre et forme vos équipes. Nos bureaux sont à Pringy et nous accompagnons les entreprises de Haute-Savoie et du bassin annécien.
 
@@ -1169,11 +1165,11 @@ Oui. Demandez une démonstration personnalisée depuis cette page ou au 04 50 64
 
 **Où se déroulent les formations ?**
 
-Dans nos locaux ou sur site, en individuel ou en groupe, avec un programme adapté à vos besoins.
+Dans nos locaux, dans les vôtres ou à distance, en individuel ou en petit groupe d'une même entreprise (trois personnes au plus), avec un programme adapté à vos besoins.
 
 #### Prêt à optimiser votre gestion ?
 
-Découvrez nos solutions EBP lors d'une démonstration gratuite ou inscrivez-vous à l'une de nos formations.
+Découvrez nos solutions EBP lors d'une démonstration ou inscrivez-vous à l'une de nos formations.
 
 ## EBP Comptabilité
 
@@ -1202,9 +1198,9 @@ L'excellence pour les experts
 
 ##### Pourquoi choisir EBP ?
 
-###### Fiable et sécurisé
+###### Éditeur français
 
-Solutions éprouvées depuis plus de 30 ans
+EBP édite des logiciels de gestion depuis 1984
 
 ###### Support expert
 
@@ -1220,7 +1216,7 @@ Grandit avec votre entreprise
 
 #### Formation EBP Comptabilité
 
-Notre formation EBP Comptabilité vous permettra d'acquérir une maîtrise complète du logiciel. De la saisie des écritures à l'édition des états comptables, vous apprendrez toutes les fonctionnalités essentielles pour une gestion comptable efficace.
+De la création du dossier à l'édition des états comptables, la formation vous apprend à tenir votre comptabilité au quotidien dans EBP.
 
 **Durée**
 
@@ -1228,7 +1224,7 @@ Notre formation EBP Comptabilité vous permettra d'acquérir une maîtrise compl
 
 **Niveau**
 
-Débutant à intermédiaire
+Initial
 
 **Tarif**
 
@@ -1236,29 +1232,28 @@ Sur devis
 
 ##### Objectifs
 
-- Maîtriser les bases de la comptabilité dans EBP
-- Paramétrer et personnaliser le logiciel
-- Effectuer la saisie comptable au quotidien
-- Réaliser les opérations de fin de période
-- Éditer les états comptables réglementaires
-- Gérer la TVA et les déclarations fiscales
+- Paramétrer le logiciel et l'adapter à vos besoins
+- Saisir et lettrer les écritures au quotidien
+- Suivre échéancier, relances et règlements
+- Suivre votre trésorerie
+- Éditer un état comptable
 
 ##### Programme
 
-- 1 Découverte de l'interface et paramétrage initial
-- 2 Création et gestion du plan comptable
-- 3 Saisie des écritures comptables
-- 4 Rapprochement bancaire et lettrage
-- 5 Gestion des immobilisations
-- 6 TVA et déclarations fiscales
-- 7 Clôture d'exercice et états de synthèse
-- 8 Sauvegarde et archivage des données
+- 1 Création et paramétrage du dossier
+- 2 Ergonomie et prise en main
+- 3 Journaux, plan comptable et banques
+- 4 Saisie des écritures, guides et abonnements
+- 5 Lettrage et rapprochement bancaire
+- 6 Trésorerie et échéanciers
+- 7 Grand livre, journal, balance, bilan préparatoire
+- 8 Sauvegarde des données
 
 ##### Prérequis
 
-- Connaissances de base en comptabilité générale
-- Utilisation courante de Windows
-- Notions de base en informatique
+- Notions de comptabilité : comptes, journaux, balances
+- Être à l'aise avec un ordinateur
+- Parler et écrire le français
 
 Formation accessible aux personnes en situation de handicap — consulter notre engagement
 
@@ -1270,7 +1265,7 @@ Revendeur et intégrateur EBP à Annecy, Solution Logique vous aide à choisir e
 
 **Quelle version d'EBP Comptabilité choisir ?**
 
-ACTIV pour débuter avec une comptabilité générale complète. PRO pour la déclaration de TVA intégrée, la gestion des impayés et le rapprochement bancaire automatique. ELITE pour le multi-dossiers, le multi-utilisateurs, les ratios financiers et le reporting avancé.
+ACTIV pour débuter : saisie, déclaration de TVA et rapprochement bancaire. PRO pour ajouter la comptabilité analytique, la gestion des impayés et les prévisions de trésorerie. ELITE pour l'analytique sans limite de plans, les prévisions sur plusieurs banques et un nombre d'utilisateurs non limité.
 
 **Peut-on voir le logiciel avant de l'acheter ?**
 
@@ -1278,7 +1273,7 @@ Oui. Demandez une démonstration personnalisée depuis cette page ou au 04 50 64
 
 **Combien de temps dure la formation ?**
 
-Trois jours, du niveau débutant à intermédiaire, sur devis. Le programme détaillé figure dans la section Formation de cette page.
+Deux jours, en quatre demi-journées, niveau initial, sur devis. Le programme détaillé figure dans la section Formation de cette page.
 
 **Et si EBP ne fait pas exactement ce dont nous avons besoin ?**
 
@@ -1315,9 +1310,9 @@ L'excellence pour les experts du commerce
 
 ##### Pourquoi choisir EBP ?
 
-###### Fiable et sécurisé
+###### Éditeur français
 
-Solutions éprouvées depuis plus de 30 ans
+EBP édite des logiciels de gestion depuis 1984
 
 ###### Support expert
 
@@ -1333,7 +1328,7 @@ Grandit avec votre entreprise
 
 #### Formation EBP Gestion Commerciale
 
-Apprenez à maîtriser toutes les fonctionnalités d'EBP Gestion Commerciale pour gérer efficacement vos ventes, achats, stocks et relations clients. Une formation complète pour transformer votre approche commerciale.
+Du paramétrage du dossier aux statistiques, la formation vous apprend à gérer vos ventes, vos achats, vos règlements et vos stocks dans EBP Gestion Commerciale.
 
 **Durée**
 
@@ -1341,7 +1336,7 @@ Apprenez à maîtriser toutes les fonctionnalités d'EBP Gestion Commerciale pou
 
 **Niveau**
 
-Débutant à confirmé
+Initial
 
 **Tarif**
 
@@ -1349,29 +1344,28 @@ Sur devis
 
 ##### Objectifs
 
-- Paramétrer EBP Gestion Commerciale selon vos besoins
-- Gérer efficacement vos fichiers clients et fournisseurs
-- Maîtriser le processus de vente complet
-- Optimiser la gestion des stocks et approvisionnements
-- Éditer devis, factures et documents commerciaux
-- Analyser vos performances commerciales
+- Paramétrer le logiciel et l'adapter à vos besoins
+- Créer et enrichir vos bases clients et articles
+- Émettre devis, commandes, bons de livraison et factures
+- Gérer les règlements et les relances
+- Suivre les achats et les stocks
 
 ##### Programme
 
-- 1 Installation et paramétrage du logiciel
-- 2 Création des fichiers clients et fournisseurs
-- 3 Gestion du catalogue articles et tarifs
-- 4 Cycle de vente : devis, commandes, livraisons, factures
-- 5 Gestion des achats et des stocks
-- 6 Encaissements et règlements
-- 7 États et statistiques commerciales
-- 8 Liaison avec la comptabilité
+- 1 Ergonomie et prise en main
+- 2 Paramètres de la société
+- 3 Mise en place du dossier : clients, fournisseurs, articles
+- 4 Chaîne de vente : devis, commandes, livraisons, factures
+- 5 Transfert vers la comptabilité
+- 6 Règlements, relances et remises en banque
+- 7 Stocks et achats
+- 8 Statistiques et sauvegarde
 
 ##### Prérequis
 
-- Connaissances de base en gestion commerciale
-- Maîtrise de l'environnement Windows
-- Expérience en gestion d'entreprise recommandée
+- Notions de gestion : chaîne de vente, stocks, TVA
+- Être à l'aise avec un ordinateur
+- Parler et écrire le français
 
 Formation accessible aux personnes en situation de handicap — consulter notre engagement
 
@@ -1383,7 +1377,7 @@ Solution Logique, revendeur et intégrateur EBP à Annecy, vous aide à choisir 
 
 **Quelle version d'EBP Gestion Commerciale choisir ?**
 
-ACTIV pour débuter : clients, fournisseurs, articles, devis et factures. PRO pour le cycle de vente complet, la gestion avancée des stocks, les règlements et les relances clients. ELITE pour le multi-sociétés, le multi-devises, le multi-magasins et les connecteurs e-commerce.
+ACTIV pour débuter : clients, fournisseurs, articles, devis, factures et stocks. PRO pour ajouter la facturation périodique, la gestion des impayés et les stocks sur plusieurs dépôts. ELITE pour l'analytique, les nomenclatures multiniveaux et un nombre d'utilisateurs non limité.
 
 **Peut-on voir le logiciel avant de l'acheter ?**
 
@@ -1391,7 +1385,7 @@ Oui. Demandez une démonstration personnalisée depuis cette page ou au 04 50 64
 
 **Combien de temps dure la formation ?**
 
-Trois jours, du niveau débutant à confirmé, sur devis. Le programme détaillé figure dans la section Formation de cette page.
+Deux jours, en quatre demi-journées, niveau initial, sur devis. Le programme détaillé figure dans la section Formation de cette page.
 
 **Et si EBP ne fait pas exactement ce dont nous avons besoin ?**
 
@@ -1414,23 +1408,23 @@ Solutions spécialisées pour les professionnels du BTP. Gérez vos devis, chant
 
 Des solutions adaptées à chaque besoin, de l'essentiel à l'expertise
 
-##### EBP Gestion Bâtiment
+##### EBP Bâtiment ACTIV
 
-La gestion de chantiers simplifiée
-
-##### EBP Expert Bâtiment
-
-L'excellence pour les professionnels du BTP
+Du devis à la facture de situation
 
 ##### EBP Bâtiment PRO
 
-Solution complète métré-devis-facture
+Pour suivre ses chantiers et leur rentabilité
+
+##### EBP Bâtiment ELITE
+
+L'excellence pour les professionnels du BTP
 
 ##### Pourquoi choisir EBP ?
 
-###### Fiable et sécurisé
+###### Éditeur français
 
-Solutions éprouvées depuis plus de 30 ans
+EBP édite des logiciels de gestion depuis 1984
 
 ###### Support expert
 
@@ -1444,9 +1438,9 @@ Adaptable à votre secteur d'activité
 
 Grandit avec votre entreprise
 
-#### Formation EBP Gestion Bâtiment
+#### Formation EBP Bâtiment
 
-Formation spécialisée pour les professionnels du BTP. Apprenez à gérer efficacement vos devis, chantiers, planning et facturation avec EBP Bâtiment. Une solution complète adaptée aux spécificités du secteur.
+Du chiffrage du devis au décompte général et définitif, la formation vous apprend à gérer vos ventes, vos achats, vos règlements et vos stocks dans EBP Bâtiment.
 
 **Durée**
 
@@ -1454,7 +1448,7 @@ Formation spécialisée pour les professionnels du BTP. Apprenez à gérer effic
 
 **Niveau**
 
-Spécialisé BTP
+Initial
 
 **Tarif**
 
@@ -1462,41 +1456,40 @@ Sur devis
 
 ##### Objectifs
 
-- Paramétrer EBP Bâtiment selon votre activité
-- Créer des devis détaillés avec métrés
-- Gérer le planning et l'avancement des chantiers
-- Maîtriser la facturation et situations de travaux
-- Suivre la rentabilité de vos chantiers
-- Gérer les sous-traitants et fournisseurs
+- Paramétrer le logiciel et l'adapter à vos besoins
+- Chiffrer un devis de bâtiment
+- Créer et modifier vos documents d'achat et de vente
+- Gérer les stocks, le suivi des chantiers et des affaires
+- Gérer les règlements et les relances
 
 ##### Programme
 
-- 1 Paramétrage spécifique BTP et bibliothèques d'ouvrages
-- 2 Création de devis et métrés détaillés
-- 3 Gestion des chantiers et planning
-- 4 Suivi d'avancement et situations de travaux
-- 5 Facturation et attachements
-- 6 Gestion des approvisionnements chantier
-- 7 Sous-traitance et co-traitance
-- 8 Analyse de rentabilité et tableaux de bord
+- 1 Ergonomie, prise en main et paramètres
+- 2 Mise en place du dossier : clients, fournitures, ouvrages
+- 3 Devis : tranches, métrés, prix de revient et marge
+- 4 Avenants, compte prorata et retenue de garantie
+- 5 Situations de travaux et décompte général et définitif
+- 6 Règlements, relances et transfert en comptabilité
+- 7 Stocks et achats
+- 8 Statistiques et sauvegarde
 
 ##### Prérequis
 
-- Expérience dans le secteur du BTP
-- Connaissances en gestion de chantiers
-- Maîtrise de base de l'informatique
+- Notions de gestion et termes des métiers du bâtiment
+- Être à l'aise avec un ordinateur
+- Parler et écrire le français
 
 Formation accessible aux personnes en situation de handicap — consulter notre engagement
 
 #### EBP Bâtiment pour les entreprises du BTP de Haute-Savoie
 
-Artisans et entreprises du BTP de Haute-Savoie : Solution Logique, revendeur et intégrateur EBP à Annecy, vous aide à choisir entre EBP Gestion Bâtiment, Bâtiment PRO et Expert Bâtiment, paramètre vos bibliothèques d'ouvrages et forme vos équipes aux devis, métrés et situations de travaux.
+Artisans et entreprises du BTP de Haute-Savoie : Solution Logique, revendeur et intégrateur EBP à Annecy, vous aide à choisir entre EBP Bâtiment ACTIV, PRO et ELITE, paramètre vos bibliothèques d'ouvrages et forme vos équipes aux devis, métrés et situations de travaux.
 
 #### Questions fréquentes
 
 **Quelle version d'EBP Bâtiment choisir ?**
 
-EBP Gestion Bâtiment pour les devis, métrés, chantiers et la facturation de situations. Bâtiment PRO pour le métré-devis-facture détaillé avec bibliothèques d'ouvrages et indexation des prix. Expert Bâtiment pour le multi-chantiers, la sous-traitance, le planning Gantt et l'application mobile chantier.
+ACTIV pour les devis, les métrés et les situations de travaux. PRO pour ajouter le planning, le suivi financier des chantiers, les avenants et la sous-traitance. ELITE pour les devis d'exécution, le diagramme de Gantt et un nombre d'utilisateurs non limité.
 
 **Peut-on voir le logiciel avant de l'acheter ?**
 
@@ -1504,7 +1497,7 @@ Oui. Demandez une démonstration personnalisée depuis cette page ou au 04 50 64
 
 **Combien de temps dure la formation ?**
 
-Trois jours, sur devis. Elle s'adresse à des personnes qui connaissent déjà le BTP et la gestion de chantiers ; le programme détaillé figure dans la section Formation de cette page.
+Deux jours, en quatre demi-journées, niveau initial, sur devis. Elle s'adresse à des personnes qui connaissent les termes des métiers du bâtiment ; le programme détaillé figure dans la section Formation de cette page.
 
 **Et si EBP ne fait pas exactement ce dont nous avons besoin ?**
 
@@ -1745,7 +1738,7 @@ Une question, ou un problème qui continue : appelez-nous au 04 50 64 02 33 (du 
 
 #### Parlons de votre projet
 
-Un diagnostic gratuit de votre système informatique, sans engagement. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
+Décrivez-nous votre système informatique et ce qui vous gêne. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
 
 ##### Nos coordonnées
 
@@ -1856,7 +1849,7 @@ Une question, ou un problème qui continue : appelez-nous au 04 50 64 02 33 (du 
 
 #### Parlons de votre projet
 
-Un diagnostic gratuit de votre système informatique, sans engagement. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
+Décrivez-nous votre système informatique et ce qui vous gêne. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
 
 ##### Nos coordonnées
 
@@ -1938,7 +1931,7 @@ Pour le scan vers un dossier partagé, le manuel d'un fabricant de copieurs cite
 - Scan vers dossier : le poste qui contient le dossier est-il allumé ? Le dossier a-t-il été renommé, déplacé, ou ses droits modifiés ? Le poste vient-il de recevoir une mise à jour importante de Windows ?
 - Vérifiez le câble réseau du copieur.
 
-À savoir avant la fin de l'année : Microsoft a annoncé que l'envoi de mails par un appareil avec une simple adresse et un mot de passe (l'authentification de base de SMTP AUTH) sera désactivé par défaut fin décembre 2026 pour les organisations Microsoft 365 existantes. L'administrateur pourra encore le réactiver ; la date de suppression définitive sera annoncée au second semestre 2027. Si votre copieur envoie ses scans de cette façon, faites vérifier son réglage : l'authentification moderne (OAuth) devient la méthode prise en charge, et Microsoft décrit d'autres méthodes d'envoi, comme le relais par un connecteur.
+À savoir : Microsoft a annoncé que l'envoi de mails par un appareil avec une simple adresse et un mot de passe (l'authentification de base de SMTP AUTH) sera désactivé par défaut fin décembre 2026 pour les organisations Microsoft 365 existantes. L'administrateur pourra encore le réactiver ; la date de suppression définitive sera annoncée au second semestre 2027. Si votre copieur envoie ses scans de cette façon, faites vérifier son réglage : l'authentification moderne (OAuth) devient la méthode prise en charge, et Microsoft décrit d'autres méthodes d'envoi, comme le relais par un connecteur.
 
 #### Ce qu'il ne faut pas faire
 
@@ -1953,7 +1946,7 @@ Pour le scan vers un dossier partagé, le manuel d'un fabricant de copieurs cite
 - L'imprimante a disparu de tous les postes, ou l'impression passe par un serveur.
 - Le Spouleur d'impression doit être relancé, ou le pilote réinstallé.
 - Le réglage du copieur est à reprendre : compte d'envoi, carnet d'adresses, dossier de destination, signature SMB, microprogramme.
-- Un réglage Microsoft 365 est à faire par l'administrateur : envoi authentifié de la boîte du copieur, connecteur de relais, passage à une autre méthode d'envoi avant la fin de 2026.
+- Un réglage Microsoft 365 est à faire par l'administrateur : envoi authentifié de la boîte du copieur, connecteur de relais, passage à une autre méthode d'envoi.
 - Une exception de pare-feu ou d'antivirus est à créer pour le copieur.
 
 Notez le message exact et le modèle de l'appareil, puis appelez le standard au 04 50 64 02 33. Ce qui se règle depuis un poste peut se faire à distance, par télémaintenance.
@@ -1980,7 +1973,7 @@ Une question, ou un problème qui continue : appelez-nous au 04 50 64 02 33 (du 
 
 #### Parlons de votre projet
 
-Un diagnostic gratuit de votre système informatique, sans engagement. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
+Décrivez-nous votre système informatique et ce qui vous gêne. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
 
 ##### Nos coordonnées
 
@@ -2094,7 +2087,7 @@ Une question, ou un problème qui continue : appelez-nous au 04 50 64 02 33 (du 
 
 #### Parlons de votre projet
 
-Un diagnostic gratuit de votre système informatique, sans engagement. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
+Décrivez-nous votre système informatique et ce qui vous gêne. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
 
 ##### Nos coordonnées
 
@@ -2192,7 +2185,7 @@ Une question, ou un problème qui continue : appelez-nous au 04 50 64 02 33 (du 
 
 #### Parlons de votre projet
 
-Un diagnostic gratuit de votre système informatique, sans engagement. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
+Décrivez-nous votre système informatique et ce qui vous gêne. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
 
 ##### Nos coordonnées
 
@@ -2288,7 +2281,7 @@ Une question, ou un problème qui continue : appelez-nous au 04 50 64 02 33 (du 
 
 #### Parlons de votre projet
 
-Un diagnostic gratuit de votre système informatique, sans engagement. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
+Décrivez-nous votre système informatique et ce qui vous gêne. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
 
 ##### Nos coordonnées
 
@@ -2408,7 +2401,7 @@ Une question, ou un problème qui continue : appelez-nous au 04 50 64 02 33 (du 
 
 #### Parlons de votre projet
 
-Un diagnostic gratuit de votre système informatique, sans engagement. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
+Décrivez-nous votre système informatique et ce qui vous gêne. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
 
 ##### Nos coordonnées
 
@@ -2433,7 +2426,7 @@ Lun - Ven : 8h30 - 12h00 / 14h00 - 17h30 Fermé samedi et dimanche
 Adresse : https://solution-logique.fr/conseils/facture-electronique-pme-2026-2027/
 Calendrier, plateforme agréée, nouvelles mentions, e-reporting, sanctions, et comment préparer vos logiciels.
 
-Conseils Publié le 30 octobre 2026, mis à jour le 25 novembre 2026 Par Solution Logique
+Conseils Publié le 30 octobre 2026, mis à jour le 28 décembre 2026 Par Solution Logique
 
 ### Facture électronique : ce qui change pour les PME en 2026 et 2027
 
@@ -2443,7 +2436,7 @@ Depuis le 1er septembre 2026, toutes les entreprises doivent pouvoir recevoir de
 
 La réforme est entrée en application le 1er septembre 2026. Depuis cette date, toutes les entreprises assujetties à la TVA en France, quelle que soit leur taille, doivent être en mesure de recevoir des factures électroniques. Les grandes entreprises et les entreprises de taille intermédiaire doivent, elles, déjà émettre leurs factures sous forme électronique et transmettre à l'administration leurs données de transaction et de paiement.
 
-Pour les PME et les micro-entreprises, l'obligation d'émettre arrive au 1er septembre 2027, en même temps que la transmission des données (l'e-reporting). L'administration fiscale parle d'un « maintien du calendrier légal » : aucune page officielle ne fait état d'un report. Le 3 novembre 2026, l'Assemblée nationale a bien adopté un amendement qui en exemptait les PME, les micro-entreprises et les exploitants agricoles, mais elle a rejeté le lendemain le projet de loi de finances pour 2027 en première lecture. Le Sénat examine à son tour le texte, et un amendement visant les micro-entreprises et les exploitants agricoles y a été déposé le 21 novembre. Tant qu'une loi ne le change pas, ce calendrier s'applique. Une entreprise peut aussi passer à l'émission électronique avant son échéance si elle le souhaite.
+Pour les PME et les micro-entreprises, l'obligation d'émettre arrive au 1er septembre 2027, en même temps que la transmission des données (l'e-reporting). L'administration fiscale parle d'un « maintien du calendrier légal » : aucune page officielle ne fait état d'un report. Le 3 novembre 2026, l'Assemblée nationale a bien adopté un amendement qui en exemptait les PME, les micro-entreprises et les exploitants agricoles, mais elle a rejeté le lendemain le projet de loi de finances pour 2027 en première lecture. Le texte définitif du budget, adopté le 18 décembre 2026 et soumis depuis au Conseil constitutionnel, ne contient aucune disposition sur la facture électronique : ce calendrier s'applique. Une entreprise peut aussi passer à l'émission électronique avant son échéance si elle le souhaite.
 
 Qui est une PME ? Une entreprise de moins de 250 personnes dont le chiffre d'affaires ne dépasse pas 50 millions d'euros, ou dont le total de bilan ne dépasse pas 43 millions. Une micro-entreprise compte moins de 10 personnes, avec un chiffre d'affaires ou un total de bilan d'au plus 2 millions d'euros.
 
@@ -2489,7 +2482,7 @@ La loi de finances pour 2026 a relevé les amendes : 50 € par facture non émi
 
 Nous accompagnons les PME de Haute-Savoie sur l'ensemble : liaisons entre facturation, comptabilité, banque et boutique en ligne, mises à jour et paramétrage des logiciels de gestion, formation des équipes. Voir nos pages Développement sur mesure et Logiciels EBP. L'administration répond aussi aux questions au 0806 807 807.
 
-Article à jour au 25 novembre 2026. Les versions et les conditions des éditeurs évoluent : les notes de version de votre logiciel font foi.
+Calendrier vérifié le 28 décembre 2026 ; le reste de l'article est à jour au 25 novembre 2026. Les versions et les conditions des éditeurs évoluent : les notes de version de votre logiciel font foi.
 
 Besoin d'aide ?
 
@@ -2503,6 +2496,7 @@ Une question, ou un problème qui continue : appelez-nous au 04 50 64 02 33 (du 
 
 #### Sources
 
+- Projet de loi de finances pour 2027, texte définitif adopté (T.A. n° 413), Assemblée nationale, page mise à jour le 18 décembre 2026, consultée le 28 décembre 2026.
 - À partir de quand suis-je concerné par la réforme de la facturation électronique ?, impots.gouv.fr, page mise à jour le 16 janvier 2026, consultée le 25 novembre 2026.
 - Facturation électronique : guide pratique de démarrage au 1er septembre 2026, DGFiP, page mise à jour le 9 juillet 2026, consultée le 25 novembre 2026.
 - Je découvre la facturation électronique, impots.gouv.fr, page mise à jour le 26 mai 2026, consultée le 25 novembre 2026.
@@ -2522,7 +2516,7 @@ Une question, ou un problème qui continue : appelez-nous au 04 50 64 02 33 (du 
 
 #### Parlons de votre projet
 
-Un diagnostic gratuit de votre système informatique, sans engagement. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
+Décrivez-nous votre système informatique et ce qui vous gêne. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
 
 ##### Nos coordonnées
 
@@ -2581,7 +2575,7 @@ Depuis nos bureaux de Pringy : environ 74 km et 1 h 05 de route jusqu'à Thonon-
 
 #### Parlons de votre projet
 
-Un diagnostic gratuit de votre système informatique, sans engagement. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
+Décrivez-nous votre système informatique et ce qui vous gêne. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
 
 ##### Nos coordonnées
 
@@ -2616,7 +2610,7 @@ La vallée de l'Arve et le Faucigny sont, après le bassin annécien, l'un des s
 
 La Roche-sur-Foron et Bonneville sont à une demi-heure de nos bureaux de Pringy, Cluses à quarante minutes. Nous venons sur place pour installer une nouvelle version, former une équipe ou reprendre un dossier, et nous réglons à distance, par télémaintenance, les questions du quotidien.
 
-Plusieurs entreprises de la vallée nous confient aussi leur téléphonie et la maintenance de leur informatique : un seul interlocuteur pour les postes, le téléphone et le logiciel. Quand le logiciel standard ne suffit plus, nous développons l'application qui manque, et nous accompagnons les équipes qui veulent se servir de l'IA.
+Plusieurs entreprises de la vallée nous confient aussi leur téléphonie et la maintenance de leur informatique : une seule entreprise pour les postes, le téléphone et le logiciel. Quand le logiciel standard ne suffit plus, nous développons l'application qui manque, et nous accompagnons les équipes qui veulent se servir de l'IA.
 
 #### Où nous intervenons
 
@@ -2647,7 +2641,7 @@ Depuis nos bureaux de Pringy : environ 33 km et 30 min de route jusqu'à La Roch
 
 #### Parlons de votre projet
 
-Un diagnostic gratuit de votre système informatique, sans engagement. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
+Décrivez-nous votre système informatique et ce qui vous gêne. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
 
 ##### Nos coordonnées
 
@@ -2707,7 +2701,7 @@ Depuis nos bureaux de Pringy : environ 38 km et 30 min de route jusqu'à Aix-les
 
 #### Parlons de votre projet
 
-Un diagnostic gratuit de votre système informatique, sans engagement. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
+Décrivez-nous votre système informatique et ce qui vous gêne. Nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
 
 ##### Nos coordonnées
 

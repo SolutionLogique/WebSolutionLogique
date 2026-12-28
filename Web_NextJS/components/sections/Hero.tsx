@@ -17,14 +17,12 @@ import Button from "@/components/ui/Button";
      bleu-vers-vert a un aplat. */
 
 /* Maquette du 29/10/2026 (ordre de 16:00 : la technique et le materiel
-   d'abord) : trois faits deja ecrits ailleurs sur le site (creation en 1990,
-   les zones servies des donnees structurees, les memes interlocuteurs d'une
-   intervention a l'autre) a la place de « 500+ clients » et « 8 experts
-   certifies », sans source. Chiffres a valider par la direction. */
+   d'abord). Sources relues le 28/12/2026 : creation au registre des
+   entreprises, zones et nombre de clients dans les factures depuis 2012. */
 const PREUVES = [
   { valeur: "1990", libelle: "Créée à Annecy" },
   { valeur: "74 · 73", libelle: "Sur site en Haute-Savoie et en Savoie" },
-  { valeur: "1", libelle: "Interlocuteur, le même à chaque fois" },
+  { valeur: "500+", libelle: "Entreprises accompagnées" },
 ];
 
 function Hero() {

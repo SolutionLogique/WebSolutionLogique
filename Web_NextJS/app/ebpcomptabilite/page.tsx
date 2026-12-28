@@ -13,13 +13,13 @@ export default function EBPComptabilite() {
           subtitle: "Solution essentielle pour débuter",
           level: "Essentiel",
           features: [
-            "Comptabilité générale complète",
-            "Saisie automatisée des écritures",
-            "Tableau de bord synthétique",
-            "États comptables de base",
-            "Sauvegarde automatique"
+            "Saisie simplifiée, guidée ou par journal",
+            "Traitement automatisé des factures",
+            "Tableau de bord",
+            "Journaux, grand livre, balance",
+            "Déclaration de TVA"
           ],
-          pdfLink: "ebp-logiciel-comptabilite-activ-2022.pdf"
+          pdfLink: "ebp-gamme-comptabilite-2026-11.pdf"
         },
         {
           title: "EBP Comptabilité PRO",
@@ -27,14 +27,14 @@ export default function EBPComptabilite() {
           level: "Professionnel",
           popular: true,
           features: [
-            "Comptabilité générale avancée",
-            "Saisie automatisée intelligente",
-            "Tableau de bord personnalisable",
-            "Déclaration de TVA intégrée",
-            "Gestion complète des impayés",
-            "Rapprochement bancaire automatique"
+            "Toutes fonctionnalités ACTIV incluses",
+            "Comptabilité analytique (3 plans)",
+            "Affectation bancaire automatique",
+            "Prévision de trésorerie",
+            "Gestion des impayés et des relances",
+            "Échéancier interactif"
           ],
-          pdfLink: "ebp-logiciel-comptabilite-pro-2022.pdf"
+          pdfLink: "ebp-gamme-comptabilite-2026-11.pdf"
         },
         {
           title: "EBP Comptabilité ELITE",
@@ -42,46 +42,45 @@ export default function EBPComptabilite() {
           level: "Expert",
           features: [
             "Toutes fonctionnalités PRO incluses",
-            "Ratios financiers avancés",
-            "Personnalisation complète du logiciel",
-            "Fiches et vues sur mesure",
-            "Reporting avancé et KPI",
-            "Multi-dossiers et multi-utilisateurs",
-            "API et connecteurs métier"
+            "Comptabilité analytique sans limite de plans",
+            "Prévision de trésorerie multibanque",
+            "Écritures de régularisation",
+            "Déclaration des honoraires (DAS2)",
+            "Champs personnalisés",
+            "Nombre d'utilisateurs non limité"
           ],
-          pdfLink: "ebp-logiciel-comptabilite-elite-2022.pdf"
+          pdfLink: "ebp-gamme-comptabilite-2026-11.pdf"
         }
       ]}
       formation={{
         titre: "Formation EBP Comptabilité",
         description:
-          "Notre formation EBP Comptabilité vous permettra d'acquérir une maîtrise complète du logiciel. De la saisie des écritures à l'édition des états comptables, vous apprendrez toutes les fonctionnalités essentielles pour une gestion comptable efficace.",
+          "De la création du dossier à l'édition des états comptables, la formation vous apprend à tenir votre comptabilité au quotidien dans EBP.",
         duree: "2 jours",
-        niveau: "Débutant à intermédiaire",
+        niveau: "Initial",
         prix: "Sur devis",
         pdfUrl: "/assets/Programme_Comptabilite_NivInitial.pdf",
         objectifs: [
-          "Maîtriser les bases de la comptabilité dans EBP",
-          "Paramétrer et personnaliser le logiciel",
-          "Effectuer la saisie comptable au quotidien",
-          "Réaliser les opérations de fin de période",
-          "Éditer les états comptables réglementaires",
-          "Gérer la TVA et les déclarations fiscales",
+          "Paramétrer le logiciel et l'adapter à vos besoins",
+          "Saisir et lettrer les écritures au quotidien",
+          "Suivre échéancier, relances et règlements",
+          "Suivre votre trésorerie",
+          "Éditer un état comptable",
         ],
         programme: [
-          "Découverte de l'interface et paramétrage initial",
-          "Création et gestion du plan comptable",
-          "Saisie des écritures comptables",
-          "Rapprochement bancaire et lettrage",
-          "Gestion des immobilisations",
-          "TVA et déclarations fiscales",
-          "Clôture d'exercice et états de synthèse",
-          "Sauvegarde et archivage des données",
+          "Création et paramétrage du dossier",
+          "Ergonomie et prise en main",
+          "Journaux, plan comptable et banques",
+          "Saisie des écritures, guides et abonnements",
+          "Lettrage et rapprochement bancaire",
+          "Trésorerie et échéanciers",
+          "Grand livre, journal, balance, bilan préparatoire",
+          "Sauvegarde des données",
         ],
         prerequis: [
-          "Connaissances de base en comptabilité générale",
-          "Utilisation courante de Windows",
-          "Notions de base en informatique",
+          "Notions de comptabilité : comptes, journaux, balances",
+          "Être à l'aise avec un ordinateur",
+          "Parler et écrire le français",
         ],
       }}
     />

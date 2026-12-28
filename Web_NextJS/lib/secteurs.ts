@@ -86,7 +86,7 @@ export const SECTEURS: Secteur[] = [
     paragraphes: [
       "La vallée de l'Arve et le Faucigny sont, après le bassin annécien, l'un des secteurs où nous suivons le plus d'entreprises : leur informatique, leur téléphonie et, pour la plupart, leurs logiciels EBP en comptabilité, en gestion commerciale ou dans le bâtiment.",
       "La Roche-sur-Foron et Bonneville sont à une demi-heure de nos bureaux de Pringy, Cluses à quarante minutes. Nous venons sur place pour installer une nouvelle version, former une équipe ou reprendre un dossier, et nous réglons à distance, par télémaintenance, les questions du quotidien.",
-      "Plusieurs entreprises de la vallée nous confient aussi leur téléphonie et la maintenance de leur informatique : un seul interlocuteur pour les postes, le téléphone et le logiciel. Quand le logiciel standard ne suffit plus, nous développons l'application qui manque, et nous accompagnons les équipes qui veulent se servir de l'IA.",
+      "Plusieurs entreprises de la vallée nous confient aussi leur téléphonie et la maintenance de leur informatique : une seule entreprise pour les postes, le téléphone et le logiciel. Quand le logiciel standard ne suffit plus, nous développons l'application qui manque, et nous accompagnons les équipes qui veulent se servir de l'IA.",
     ],
     services: [
       { chemin: "/informatique", texte: "maintenance informatique" },

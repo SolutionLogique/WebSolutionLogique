@@ -404,7 +404,7 @@ describe("NosServices Component", () => {
     test("devrait avoir des informations de contact", () => {
       render(<NosServices />);
       // Vérifier la présence d'informations de contact
-      expect(screen.getByText(/Support technique instantané/)).toBeInTheDocument();
+      expect(screen.getByText(/Support technique à distance/)).toBeInTheDocument();
     });
   });
 

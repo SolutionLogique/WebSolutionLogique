@@ -10,7 +10,6 @@ import {
   Building,
   Award,
   BookOpen,
-  Download,
   Play,
   Star,
   Users,
@@ -30,10 +29,10 @@ const logicielsData = [
     href: "/ebpcomptabilite",
     features: [
       "Saisie comptable simplifiée",
-      "Déclarations fiscales automatiques",
-      "Tableaux de bord en temps réel",
-      "Synchronisation bancaire",
-      "Sauvegarde cloud sécurisée"
+      "Déclaration de TVA",
+      "Tableau de bord",
+      "Import automatique des relevés bancaires",
+      "Rapprochement bancaire"
     ],
     popular: false
   },
@@ -45,10 +44,10 @@ const logicielsData = [
     href: "/ebpgestionco",
     features: [
       "Gestion des devis et factures",
-      "Suivi des stocks en temps réel",
-      "CRM intégré",
-      "Statistiques commerciales avancées",
-      "Mobile et multi-sites"
+      "Mouvements de stock et inventaire",
+      "Relances clients",
+      "Statistiques commerciales",
+      "Transfert vers EBP Comptabilité"
     ],
     popular: true
   },
@@ -59,11 +58,11 @@ const logicielsData = [
     image: "/assets/batiments.webp",
     href: "/ebpbatiment",
     features: [
-      "Devis et métrés automatisés",
-      "Suivi de chantiers en temps réel",
-      "Gestion des sous-traitants",
-      "Planning et ressources",
-      "Facturation intégrée"
+      "Devis et calcul de métrés",
+      "Situations de travaux",
+      "Suivi financier des chantiers (dès PRO)",
+      "Planning des chantiers (dès PRO)",
+      "Gestion de la sous-traitance (dès PRO)"
     ],
     popular: false
   }
@@ -72,25 +71,25 @@ const logicielsData = [
 const formationsData = [
   {
     title: "Formation Comptabilité",
-    description: "Maîtrisez EBP Comptabilité avec nos formateurs spécialisés",
+    description: "Tenez votre comptabilité au quotidien dans EBP Comptabilité",
     duration: "2 jours",
-    level: "Débutant à avancé",
+    level: "Initial",
     href: "/ebpcomptabilite#formation",
     icon: <Calculator />
   },
   {
     title: "Formation Gestion Commerciale", 
-    description: "Optimisez votre process commercial avec une formation personnalisée",
+    description: "Gérez ventes, achats, règlements et stocks dans EBP Gestion Commerciale",
     duration: "2 jours",
-    level: "Débutant à avancé",
+    level: "Initial",
     href: "/ebpgestionco#formation",
     icon: <TrendingUp />
   },
   {
     title: "Formation Bâtiment",
-    description: "Spécialisez-vous dans la gestion de projets BTP avec EBP Bâtiment",
+    description: "Chiffrez vos devis et facturez vos situations dans EBP Bâtiment",
     duration: "2 jours",
-    level: "Intermédiaire",
+    level: "Initial",
     href: "/ebpbatiment#formation",
     icon: <Building />
   }
@@ -232,7 +231,7 @@ export default function Logiciels() {
                     <div className="mt-auto">
                       <div className="mb-4">
                         <span className="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-medium block text-center">
-                          Version d'essai gratuite
+                          Démonstration sur demande
                         </span>
                       </div>
                       
@@ -251,8 +250,8 @@ export default function Logiciels() {
                           className="w-full"
                           href="/contact"
                         >
-                          <Download className="w-4 h-4 mr-2" />
-                          Télécharger la démo
+                          <Play className="w-4 h-4 mr-2" />
+                          Demander une démo
                         </ModernButton>
                       </div>
                     </div>
@@ -269,15 +268,15 @@ export default function Logiciels() {
                 Pourquoi choisir EBP ?
               </h3>
               <p className="text-lg text-slate-600">
-                Leader français du logiciel de gestion pour PME depuis plus de 35 ans
+                Éditeur français de logiciels de gestion pour TPE et PME depuis 1984
               </p>
             </div>
 
             <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
               {[
-                { icon: <Shield />, title: "Sécurisé", desc: "Données protégées et sauvegardées" },
-                { icon: <Users />, title: "Support expert", desc: "Accompagnement personnalisé" },
-                { icon: <Award />, title: "Certifié", desc: "Conforme aux normes françaises" },
+                { icon: <Shield />, title: "Sauvegarde", desc: "Outil de sauvegarde et de restauration inclus" },
+                { icon: <Users />, title: "Accompagnement", desc: "Installation, paramétrage et formation par nos soins" },
+                { icon: <Award />, title: "Loi anti-fraude à la TVA", desc: "Attestation éditée depuis les logiciels de gestion" },
                 { icon: <Laptop />, title: "Intuitif", desc: "Interface simple et moderne" }
               ].map((benefit, index) => (
                 <div key={index} className="text-center">
@@ -320,8 +319,8 @@ export default function Logiciels() {
                   `Durée: ${formation.duration}`,
                   `Niveau: ${formation.level}`,
                   "Formation sur-mesure",
-                  "Certificat de réussite",
-                  "Support post-formation"
+                  "Quiz d'évaluation des connaissances",
+                  "Livret pédagogique numérique"
                 ]}
               />
             ))}
@@ -336,10 +335,10 @@ export default function Logiciels() {
                 </h3>
                 <div className="space-y-4">
                   {[
-                    "Formations individuelles ou en groupe",
-                    "Dans nos locaux ou sur site",
+                    "Individuelle, ou en groupe de 3 personnes maximum",
+                    "Dans nos locaux, dans les vôtres ou à distance",
                     "Programme adapté à vos besoins",
-                    "Formateurs spécialisés EBP"
+                    "Un technicien formateur de Solution Logique"
                   ].map((item, index) => (
                     <div key={index} className="flex items-center space-x-3">
                       <CheckCircle className="w-5 h-5 text-green-400 flex-shrink-0" />
@@ -386,7 +385,7 @@ export default function Logiciels() {
             Prêt à optimiser votre gestion ?
           </h2>
           <p className="text-xl text-slate-300 mb-8 max-w-2xl mx-auto">
-            Découvrez nos solutions EBP lors d'une démonstration gratuite ou inscrivez-vous à l'une de nos formations.
+            Découvrez nos solutions EBP lors d'une démonstration ou inscrivez-vous à l'une de nos formations.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -396,7 +395,7 @@ export default function Logiciels() {
               href="/contact"
             >
               <Play className="w-5 h-5 mr-2" />
-              Démonstration gratuite
+              Demander une démonstration
             </ModernButton>
             <ModernButton 
               variant="outline" 

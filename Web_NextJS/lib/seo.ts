@@ -56,7 +56,7 @@ export const PAGES: PageSite[] = [
     titre: "Accueil",
     titreAbsolu: "Solution Logique, informatique et matériel des PME à Annecy",
     description:
-      "Solution Logique, Annecy : maintenance, matériel, sécurité et téléphonie des PME avec un interlocuteur local, développement sur mesure et logiciels EBP.",
+      "Solution Logique, Annecy : maintenance, matériel, sécurité et téléphonie des PME par une équipe locale, développement sur mesure et logiciels EBP.",
     libelle: "Accueil",
     sources: ["app/page.tsx", "components/sections"],
     prioritePlan: 1,
@@ -85,7 +85,7 @@ export const PAGES: PageSite[] = [
     chemin: "/telecom",
     titre: "Téléphonie IP et réseaux d'entreprise",
     description:
-      "Téléphonie fixe et mobile, téléphonie IP, trunk SIP, softphone et connectivité réseau entre vos sites : les solutions télécom de Solution Logique à Annecy.",
+      "Téléphonie IP, trunk SIP, softphone, accès internet par fibre ou 4G et liaisons entre vos sites : les solutions télécom de Solution Logique à Annecy.",
     libelle: "Télécom",
     parent: "/nosServices",
     service: { nom: "Téléphonie et télécom d'entreprise", type: "Téléphonie IP et connectivité" },
@@ -96,7 +96,7 @@ export const PAGES: PageSite[] = [
     chemin: "/securite",
     titre: "Sécurité informatique de l'infrastructure",
     description:
-      "Pare-feu, sécurité du réseau, protection et chiffrement des données, antivirus et surveillance : Solution Logique sécurise l'informatique des entreprises.",
+      "Pare-feu, antivirus, antispam, VPN, sauvegardes et supervision : Solution Logique sécurise l'informatique des entreprises.",
     libelle: "Sécurité",
     parent: "/nosServices",
     service: { nom: "Sécurité informatique", type: "Sécurité de l'infrastructure et des données" },
@@ -129,7 +129,7 @@ export const PAGES: PageSite[] = [
     chemin: "/logiciels",
     titre: "Logiciels EBP et formations à Annecy",
     description:
-      "Revendeur et intégrateur EBP à Annecy : Comptabilité, Gestion commerciale et Bâtiment. Démonstration gratuite, accompagnement personnalisé et formations.",
+      "Revendeur et intégrateur EBP à Annecy : Comptabilité, Gestion commerciale et Bâtiment. Démonstration sur demande, accompagnement personnalisé et formations.",
     libelle: "Logiciels EBP",
     service: { nom: "Logiciels EBP", type: "Revente, intégration et formation EBP" },
     sources: ["app/logiciels"],
@@ -139,7 +139,7 @@ export const PAGES: PageSite[] = [
     chemin: "/ebpcomptabilite",
     titre: "Logiciel EBP Comptabilité à Annecy",
     description:
-      "Logiciels EBP Comptabilité à Annecy : solutions ACTIV, PRO et ELITE pour TPE et PME. Comptabilité générale, TVA, rapprochement bancaire. Démo et devis gratuits.",
+      "Logiciels EBP Comptabilité à Annecy : solutions ACTIV, PRO et ELITE pour TPE et PME. Saisie, TVA, rapprochement bancaire. Démonstration sur demande.",
     libelle: "EBP Comptabilité",
     parent: "/logiciels",
     service: { nom: "EBP Comptabilité", type: "Revente, intégration et formation EBP Comptabilité" },
@@ -150,7 +150,7 @@ export const PAGES: PageSite[] = [
     chemin: "/ebpgestionco",
     titre: "Logiciel EBP Gestion Commerciale à Annecy",
     description:
-      "EBP Gestion Commerciale ACTIV, PRO, ELITE : ventes, achats, stocks et relation client. Démonstration, accompagnement et formation par Solution Logique à Annecy.",
+      "EBP Gestion Commerciale ACTIV, PRO, ELITE : ventes, achats, stocks et relances clients. Démonstration, accompagnement et formation par Solution Logique à Annecy.",
     libelle: "EBP Gestion Commerciale",
     parent: "/logiciels",
     service: { nom: "EBP Gestion Commerciale", type: "Revente, intégration et formation EBP Gestion Commerciale" },
@@ -161,7 +161,7 @@ export const PAGES: PageSite[] = [
     chemin: "/ebpbatiment",
     titre: "Logiciel EBP Bâtiment pour le BTP",
     description:
-      "EBP Gestion Bâtiment, Expert Bâtiment et Bâtiment PRO : devis, métrés, chantiers et facturation du BTP. Démonstration et formation par Solution Logique, Annecy.",
+      "EBP Bâtiment ACTIV, PRO et ELITE : devis, métrés, chantiers et facturation du BTP. Démonstration et formation par Solution Logique, Annecy.",
     libelle: "EBP Bâtiment",
     parent: "/logiciels",
     service: { nom: "EBP Bâtiment", type: "Revente, intégration et formation EBP Bâtiment" },

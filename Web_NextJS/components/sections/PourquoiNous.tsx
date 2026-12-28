@@ -3,33 +3,32 @@ import { MapPin, History, BadgeCheck, PhoneCall } from "lucide-react";
 
 /* Section « Pourquoi nous ».
    Concue pour tenir sans photo : ni portraits d'equipe, ni vues des locaux
-   ne sont disponibles. Ce sont le texte, les chiffres et les certifications
-   qui portent la credibilite. */
+   ne sont disponibles. Rien ici sans preuve (factures, registre). */
 
 const RAISONS = [
   {
     icon: MapPin,
     titre: "Une équipe sur place",
     texte:
-      "Basés à Annecy, nous intervenons en Haute-Savoie et dans le bassin annécien. Vos interlocuteurs sont les mêmes d'une intervention à l'autre.",
+      "Basés à Annecy, nous intervenons en Haute-Savoie et dans le bassin annécien. Une même équipe suit vos postes, votre réseau et votre téléphonie.",
   },
   {
     icon: History,
     titre: "Trente ans de continuité",
     texte:
-      "Nous accompagnons certains clients depuis leur première installation. Cette durée nous a appris ce qui tient dans le temps, et ce qui ne tient pas.",
+      "Certains clients travaillent avec nous depuis plus de dix ans. Cette durée nous a appris ce qui tient dans le temps, et ce qui ne tient pas.",
   },
   {
     icon: BadgeCheck,
-    titre: "Des compétences reconnues",
+    titre: "Des solutions que nous pratiquons",
     texte:
-      "Partenaire Microsoft, Dell Technologies et EBP. Nos techniciens sont formés sur les solutions qu'ils déploient.",
+      "Matériel Dell et Lenovo, Microsoft 365, téléphonie 3CX, logiciels EBP : nous vendons, installons et maintenons ces solutions.",
   },
   {
     icon: PhoneCall,
     titre: "Un support qui répond",
     texte:
-      "Du lundi au vendredi, 8h30-12h00 et 14h00-17h30. Une intervention à distance règle la plupart des situations dans la journée.",
+      "Du lundi au vendredi, 8h30-12h00 et 14h00-17h30. Un technicien prend la main à distance, avec votre accord, ou se déplace dans vos locaux.",
   },
 ];
 
@@ -42,7 +41,7 @@ function PourquoiNous() {
             Pourquoi les PME de la région nous font confiance
           </h2>
           <p className="text-lg text-sand-600">
-            Ni le moins cher, ni le plus gros. Le plus proche et le plus constant.
+            Une équipe à Annecy, joignable au téléphone, à distance et sur place.
           </p>
         </div>
 

@@ -4,8 +4,7 @@
    d'audit), validee et publiee le 29/10/2026. Chaque phrase reprend un fait
    deja publie sur le site ou un fait du registre des entreprises :
    - « Basés à Annecy, nous intervenons en Haute-Savoie et dans le bassin
-     annécien. Vos interlocuteurs sont les mêmes d'une intervention à
-     l'autre. » (components/sections/PourquoiNous.tsx) ;
+     annécien. » (components/sections/PourquoiNous.tsx) ;
    - horaires du support : PourquoiNous.tsx et pied de page ;
    - « PME, TPE et collectivités » : Hero.tsx, Footer.tsx ;
    - creation le 08/11/1990, siege 475 route des Vernes a Pringy (Annecy) :
@@ -74,7 +73,7 @@ export const CONTENUS_LOCAUX: Record<string, ContenuLocal> = {
     titre: "Un prestataire informatique à Annecy",
     paragraphes: [
       "Solution Logique accompagne les PME, TPE et collectivités de Haute-Savoie depuis 1990 : infrastructure et postes de travail, hébergement et sauvegardes, téléphonie et réseaux, sécurité. Nos bureaux sont à Pringy, sur la commune d'Annecy.",
-      `Nous intervenons dans vos locaux en Haute-Savoie et dans le bassin annécien, et à distance par télémaintenance. Vos interlocuteurs restent les mêmes d'une intervention à l'autre, et le support répond ${HORAIRES}.`,
+      `Nous intervenons dans vos locaux en Haute-Savoie et dans le bassin annécien, et à distance par télémaintenance. Une même équipe suit l'ensemble, et le support répond ${HORAIRES}.`,
     ],
     faq: [
       {
@@ -91,9 +90,9 @@ export const CONTENUS_LOCAUX: Record<string, ContenuLocal> = {
           "Pour les PME, les TPE et les collectivités, à Annecy, en Haute-Savoie et en Savoie.",
       },
       {
-        question: "Aurons-nous toujours le même interlocuteur ?",
+        question: "Qui intervient chez nous ?",
         reponse:
-          "Oui. Vos interlocuteurs sont les mêmes d'une intervention à l'autre : une équipe basée à Pringy, à Annecy, qui connaît votre installation.",
+          "Les techniciens de Solution Logique, basés à Pringy, sur la commune d'Annecy. Ce n'est pas toujours la même personne, mais vos demandes et leur historique sont suivis dans un même outil, partagé par l'équipe.",
       },
       FAQ_SUR_PLACE_OU_A_DISTANCE,
     ],
@@ -103,7 +102,7 @@ export const CONTENUS_LOCAUX: Record<string, ContenuLocal> = {
     titre: "Votre informatique suivie depuis Annecy",
     paragraphes: [
       "Postes de travail, serveurs, sauvegardes, hébergement : Solution Logique fournit, installe et maintient l'informatique des entreprises de Haute-Savoie depuis ses bureaux de Pringy, à Annecy. Nous intervenons dans vos locaux en Haute-Savoie et dans le bassin annécien, et réglons à distance ce qui peut l'être par télémaintenance.",
-      "Vos interlocuteurs sont les mêmes d'une intervention à l'autre.",
+      "Une même équipe suit votre matériel, votre réseau et vos sauvegardes.",
     ],
     faq: [
       {
@@ -123,18 +122,18 @@ export const CONTENUS_LOCAUX: Record<string, ContenuLocal> = {
     requete: "téléphonie IP entreprise Annecy",
     titre: "Téléphonie d'entreprise en Haute-Savoie",
     paragraphes: [
-      "Pour les entreprises d'Annecy et de Haute-Savoie, Solution Logique met en place la téléphonie IP, les trunks SIP, les softphones et les liaisons entre sites. Le même interlocuteur suit votre réseau, vos postes et votre téléphonie.",
+      "Pour les entreprises d'Annecy et de Haute-Savoie, Solution Logique met en place la téléphonie IP, les trunks SIP, les softphones et les liaisons entre sites. La même équipe suit votre réseau, vos postes et votre téléphonie.",
     ],
     faq: [
       {
         question: "Que mettez-vous en place en téléphonie ?",
         reponse:
-          "La téléphonie IP de l'entreprise, fixe et mobile : trunks SIP, softphones et liaisons entre vos sites.",
+          "La téléphonie IP de l'entreprise : postes fixes, softphones sur ordinateur et sur mobile, trunks SIP et liaisons entre vos sites.",
       },
       {
         question: "Le même prestataire peut-il suivre l'informatique et la téléphonie ?",
         reponse:
-          "Oui. Chez Solution Logique, le même interlocuteur suit votre réseau, vos postes de travail et votre téléphonie.",
+          "Oui. Chez Solution Logique, la même équipe suit votre réseau, vos postes de travail et votre téléphonie.",
       },
     ],
   },
@@ -142,13 +141,13 @@ export const CONTENUS_LOCAUX: Record<string, ContenuLocal> = {
     requete: "sécurité informatique entreprise Annecy",
     titre: "Sécurité informatique pour les PME de Haute-Savoie",
     paragraphes: [
-      "Pare-feu, sauvegardes, antivirus, surveillance du réseau : Solution Logique sécurise l'informatique des PME, TPE et collectivités de Haute-Savoie depuis Annecy. Quand une vérification plus poussée s'impose, notre audit de cybersécurité se déroule sur site, avec vos équipes informées.",
+      "Pare-feu, antivirus, antispam, sauvegardes, supervision des postes et des serveurs : Solution Logique sécurise l'informatique des PME, TPE et collectivités de Haute-Savoie depuis Annecy. Quand une vérification plus poussée s'impose, notre audit de cybersécurité se déroule sur site, avec vos équipes informées.",
     ],
     faq: [
       {
         question: "Que couvre la sécurité informatique chez Solution Logique ?",
         reponse:
-          "Le pare-feu, l'antivirus, les sauvegardes, la protection des données et la surveillance du réseau des PME, TPE et collectivités que nous suivons.",
+          "Le pare-feu, l'antivirus, l'antispam, les sauvegardes et la supervision des postes et des serveurs des PME, TPE et collectivités que nous suivons.",
       },
       {
         question: "Proposez-vous un audit de cybersécurité ?",
@@ -161,7 +160,7 @@ export const CONTENUS_LOCAUX: Record<string, ContenuLocal> = {
     requete: "audit cybersécurité Annecy",
     titre: "Un audit mené sur place, en Haute-Savoie",
     paragraphes: [
-      "Solution Logique réalise ses audits de sécurité et tests d'intrusion pour les entreprises d'Annecy et de Haute-Savoie. Le test interne se déroule dans vos locaux, avec vos équipes informées, sous mandat écrit et sur un périmètre défini à l'avance.",
+      "Solution Logique propose des audits de sécurité et des tests d'intrusion aux entreprises d'Annecy et de Haute-Savoie. Le test interne se déroule dans vos locaux, avec vos équipes informées, sous mandat écrit et sur un périmètre défini à l'avance.",
     ],
     faq: [
       {
@@ -226,7 +225,7 @@ export const CONTENUS_LOCAUX: Record<string, ContenuLocal> = {
   },
   "/logiciels": {
     requete: "revendeur EBP Annecy",
-    titre: "Votre partenaire EBP à Annecy",
+    titre: "Votre revendeur EBP à Annecy",
     paragraphes: [
       "Revendeur et intégrateur EBP à Annecy, Solution Logique présente les logiciels EBP Comptabilité, Gestion Commerciale et Bâtiment, les installe, les paramètre et forme vos équipes. Nos bureaux sont à Pringy et nous accompagnons les entreprises de Haute-Savoie et du bassin annécien.",
     ],
@@ -242,7 +241,7 @@ export const CONTENUS_LOCAUX: Record<string, ContenuLocal> = {
         // Source : onglet « Nos Formations », bloc « Formations sur mesure »
         question: "Où se déroulent les formations ?",
         reponse:
-          "Dans nos locaux ou sur site, en individuel ou en groupe, avec un programme adapté à vos besoins.",
+          "Dans nos locaux, dans les vôtres ou à distance, en individuel ou en petit groupe d'une même entreprise (trois personnes au plus), avec un programme adapté à vos besoins.",
       },
     ],
   },
@@ -256,13 +255,13 @@ export const CONTENUS_LOCAUX: Record<string, ContenuLocal> = {
       {
         question: "Quelle version d'EBP Comptabilité choisir ?",
         reponse:
-          "ACTIV pour débuter avec une comptabilité générale complète. PRO pour la déclaration de TVA intégrée, la gestion des impayés et le rapprochement bancaire automatique. ELITE pour le multi-dossiers, le multi-utilisateurs, les ratios financiers et le reporting avancé.",
+          "ACTIV pour débuter : saisie, déclaration de TVA et rapprochement bancaire. PRO pour ajouter la comptabilité analytique, la gestion des impayés et les prévisions de trésorerie. ELITE pour l'analytique sans limite de plans, les prévisions sur plusieurs banques et un nombre d'utilisateurs non limité.",
       },
       FAQ_DEMO_EBP,
       {
         question: "Combien de temps dure la formation ?",
         reponse:
-          "Trois jours, du niveau débutant à intermédiaire, sur devis. Le programme détaillé figure dans la section Formation de cette page.",
+          "Deux jours, en quatre demi-journées, niveau initial, sur devis. Le programme détaillé figure dans la section Formation de cette page.",
       },
       FAQ_SUR_MESURE_EBP,
     ],
@@ -277,13 +276,13 @@ export const CONTENUS_LOCAUX: Record<string, ContenuLocal> = {
       {
         question: "Quelle version d'EBP Gestion Commerciale choisir ?",
         reponse:
-          "ACTIV pour débuter : clients, fournisseurs, articles, devis et factures. PRO pour le cycle de vente complet, la gestion avancée des stocks, les règlements et les relances clients. ELITE pour le multi-sociétés, le multi-devises, le multi-magasins et les connecteurs e-commerce.",
+          "ACTIV pour débuter : clients, fournisseurs, articles, devis, factures et stocks. PRO pour ajouter la facturation périodique, la gestion des impayés et les stocks sur plusieurs dépôts. ELITE pour l'analytique, les nomenclatures multiniveaux et un nombre d'utilisateurs non limité.",
       },
       FAQ_DEMO_EBP,
       {
         question: "Combien de temps dure la formation ?",
         reponse:
-          "Trois jours, du niveau débutant à confirmé, sur devis. Le programme détaillé figure dans la section Formation de cette page.",
+          "Deux jours, en quatre demi-journées, niveau initial, sur devis. Le programme détaillé figure dans la section Formation de cette page.",
       },
       FAQ_SUR_MESURE_EBP,
     ],
@@ -292,19 +291,19 @@ export const CONTENUS_LOCAUX: Record<string, ContenuLocal> = {
     requete: "logiciel EBP Bâtiment Haute-Savoie",
     titre: "EBP Bâtiment pour les entreprises du BTP de Haute-Savoie",
     paragraphes: [
-      "Artisans et entreprises du BTP de Haute-Savoie : Solution Logique, revendeur et intégrateur EBP à Annecy, vous aide à choisir entre EBP Gestion Bâtiment, Bâtiment PRO et Expert Bâtiment, paramètre vos bibliothèques d'ouvrages et forme vos équipes aux devis, métrés et situations de travaux.",
+      "Artisans et entreprises du BTP de Haute-Savoie : Solution Logique, revendeur et intégrateur EBP à Annecy, vous aide à choisir entre EBP Bâtiment ACTIV, PRO et ELITE, paramètre vos bibliothèques d'ouvrages et forme vos équipes aux devis, métrés et situations de travaux.",
     ],
     faq: [
       {
         question: "Quelle version d'EBP Bâtiment choisir ?",
         reponse:
-          "EBP Gestion Bâtiment pour les devis, métrés, chantiers et la facturation de situations. Bâtiment PRO pour le métré-devis-facture détaillé avec bibliothèques d'ouvrages et indexation des prix. Expert Bâtiment pour le multi-chantiers, la sous-traitance, le planning Gantt et l'application mobile chantier.",
+          "ACTIV pour les devis, les métrés et les situations de travaux. PRO pour ajouter le planning, le suivi financier des chantiers, les avenants et la sous-traitance. ELITE pour les devis d'exécution, le diagramme de Gantt et un nombre d'utilisateurs non limité.",
       },
       FAQ_DEMO_EBP,
       {
         question: "Combien de temps dure la formation ?",
         reponse:
-          "Trois jours, sur devis. Elle s'adresse à des personnes qui connaissent déjà le BTP et la gestion de chantiers ; le programme détaillé figure dans la section Formation de cette page.",
+          "Deux jours, en quatre demi-journées, niveau initial, sur devis. Elle s'adresse à des personnes qui connaissent les termes des métiers du bâtiment ; le programme détaillé figure dans la section Formation de cette page.",
       },
       FAQ_SUR_MESURE_EBP,
     ],
@@ -321,7 +320,7 @@ export const CONTENUS_LOCAUX: Record<string, ContenuLocal> = {
     requete: "développement sur mesure Annecy",
     titre: "Développement sur mesure, en Haute-Savoie",
     paragraphes: [
-      "Nous développons pour les entreprises d'Annecy et de Haute-Savoie : applications métier, intégrations entre logiciels, états sur-mesure, reliés au logiciel de gestion qu'elles utilisent déjà, EBP ou un autre. Vous gardez le même interlocuteur pour le logiciel standard et pour ce qui le complète.",
+      "Nous développons pour les entreprises d'Annecy et de Haute-Savoie : applications métier, intégrations entre logiciels, états sur-mesure, reliés au logiciel de gestion qu'elles utilisent déjà, EBP ou un autre. Vous gardez le même prestataire pour le logiciel standard et pour ce qui le complète.",
     ],
     faq: [
       {
@@ -379,7 +378,7 @@ export const CONTENUS_LOCAUX: Record<string, ContenuLocal> = {
         // Source : section « Votre ERP n'est pas EBP ? », étape 03
         question: "Quand verrons-nous une première version ?",
         reponse:
-          "Un premier parcours utile est livré en quelques semaines, et vos équipes le testent avant d'aller plus loin.",
+          "Nous livrons d'abord un premier parcours utile, que vos équipes testent avant d'aller plus loin. Le délai est fixé avec vous avant de commencer.",
       },
     ],
   },

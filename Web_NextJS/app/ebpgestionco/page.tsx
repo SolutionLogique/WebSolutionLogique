@@ -15,26 +15,25 @@ export default function EBPGestionCo() {
           features: [
             "Gestion clients et fournisseurs",
             "Catalogue articles et tarifs",
-            "Devis et factures simples",
-            "Suivi des stocks de base",
+            "Devis, factures, avoirs et acomptes",
+            "Mouvements de stock et inventaire",
             "Statistiques commerciales"
           ],
-          pdfLink: "ebp-logiciel-gestion-commerciale-activ-2022.pdf"
+          pdfLink: "ebp-gamme-gestion-commerciale-2026-11.pdf"
         },
         {
           title: "EBP Gestion Commerciale PRO",
           subtitle: "La solution complète pour professionnels",
           level: "Professionnel",
-          popular: true,
           features: [
-            "Gestion commerciale complète",
-            "Cycle de vente intégral",
-            "Gestion avancée des stocks",
-            "Encaissements et règlements",
-            "CRM et relances clients",
-            "Tableaux de bord commerciaux"
+            "Toutes fonctionnalités ACTIV incluses",
+            "Facturation périodique",
+            "Stocks sur plusieurs dépôts",
+            "Règlements à échéances multiples",
+            "Gestion des impayés",
+            "Réapprovisionnement"
           ],
-          pdfLink: "ebp-logiciel-gestion-commerciale-pro-2022.pdf"
+          pdfLink: "ebp-gamme-gestion-commerciale-2026-11.pdf"
         },
         {
           title: "EBP Gestion Commerciale ELITE",
@@ -42,46 +41,45 @@ export default function EBPGestionCo() {
           level: "Expert",
           features: [
             "Toutes fonctionnalités PRO incluses",
-            "Multi-sociétés et multi-devises",
-            "Gestion multi-magasins",
-            "Personnalisation avancée",
-            "API et connecteurs e-commerce",
-            "Workflow et automatisations",
-            "Reporting et analytics avancés"
+            "Multidépôt et multiemplacement",
+            "Réapprovisionnement automatique",
+            "Gestion analytique",
+            "Gestion en flux tendu (contremarque)",
+            "Nomenclatures multiniveaux",
+            "Nombre d'utilisateurs non limité"
           ],
-          pdfLink: "ebp-logiciel-gestion-commerciale-elite-2022.pdf"
+          pdfLink: "ebp-gamme-gestion-commerciale-2026-11.pdf"
         }
       ]}
       formation={{
         titre: "Formation EBP Gestion Commerciale",
         description:
-          "Apprenez à maîtriser toutes les fonctionnalités d'EBP Gestion Commerciale pour gérer efficacement vos ventes, achats, stocks et relations clients. Une formation complète pour transformer votre approche commerciale.",
+          "Du paramétrage du dossier aux statistiques, la formation vous apprend à gérer vos ventes, vos achats, vos règlements et vos stocks dans EBP Gestion Commerciale.",
         duree: "2 jours",
-        niveau: "Débutant à confirmé",
+        niveau: "Initial",
         prix: "Sur devis",
         pdfUrl: "/assets/Programme_GestionCommerciale_NivInitial.pdf",
         objectifs: [
-          "Paramétrer EBP Gestion Commerciale selon vos besoins",
-          "Gérer efficacement vos fichiers clients et fournisseurs",
-          "Maîtriser le processus de vente complet",
-          "Optimiser la gestion des stocks et approvisionnements",
-          "Éditer devis, factures et documents commerciaux",
-          "Analyser vos performances commerciales",
+          "Paramétrer le logiciel et l'adapter à vos besoins",
+          "Créer et enrichir vos bases clients et articles",
+          "Émettre devis, commandes, bons de livraison et factures",
+          "Gérer les règlements et les relances",
+          "Suivre les achats et les stocks",
         ],
         programme: [
-          "Installation et paramétrage du logiciel",
-          "Création des fichiers clients et fournisseurs",
-          "Gestion du catalogue articles et tarifs",
-          "Cycle de vente : devis, commandes, livraisons, factures",
-          "Gestion des achats et des stocks",
-          "Encaissements et règlements",
-          "États et statistiques commerciales",
-          "Liaison avec la comptabilité",
+          "Ergonomie et prise en main",
+          "Paramètres de la société",
+          "Mise en place du dossier : clients, fournisseurs, articles",
+          "Chaîne de vente : devis, commandes, livraisons, factures",
+          "Transfert vers la comptabilité",
+          "Règlements, relances et remises en banque",
+          "Stocks et achats",
+          "Statistiques et sauvegarde",
         ],
         prerequis: [
-          "Connaissances de base en gestion commerciale",
-          "Maîtrise de l'environnement Windows",
-          "Expérience en gestion d'entreprise recommandée",
+          "Notions de gestion : chaîne de vente, stocks, TVA",
+          "Être à l'aise avec un ordinateur",
+          "Parler et écrire le français",
         ],
       }}
     />

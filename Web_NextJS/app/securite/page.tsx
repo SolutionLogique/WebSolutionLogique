@@ -2,7 +2,6 @@
 
 import React, { useState } from "react";
 import AncrageLocal from "@/components/sections/AncrageLocal";
-import Image from 'next/image';
 import { ModernSection, ServiceCard } from "@/components/ui";
 import { ModernButton } from "@/components/ui/modernButton";
 import PageHero from "@/components/sections/PageHero";
@@ -11,12 +10,12 @@ import {
   Shield,
   Lock,
   Eye,
-  AlertTriangle,
+  Bug,
+  Mail,
   ShieldCheck,
   Server,
   CheckCircle,
   ArrowRight,
-  Zap,
   Phone
 } from "lucide-react";
 
@@ -24,55 +23,55 @@ const securityServices = [
   {
     id: "infrastructure",
     title: "Sécurité de l'Infrastructure",
-    description: "Protection complète de votre infrastructure IT contre les menaces internes et externes avec des solutions de pointe.",
+    description: "Pare-feu, antivirus et supervision pour protéger vos serveurs, vos postes et votre accès à internet.",
     image: "/assets/securite.webp",
     features: [
-      "Pare-feu nouvelle génération (NGFW)",
-      "Protection contre les intrusions (IPS/IDS)",
-      "Sécurisation des serveurs et postes",
-      "Monitoring de sécurité 24/7",
-      "Audits de sécurité réguliers"
+      "Pare-feu fourni, installé et maintenu",
+      "Antivirus des serveurs et des postes",
+      "Supervision des serveurs et des postes",
+      "Mises à jour des systèmes et des logiciels",
+      "Audit de sécurité sur demande"
     ],
     benefits: [
-      "Protection maximale",
-      "Détection proactive",
-      "Conformité assurée"
+      "Pare-feu maintenu",
+      "Postes protégés",
+      "Alertes suivies"
     ]
   },
   {
     id: "reseau",
     title: "Sécurité du Réseau",
-    description: "Sécurisation avancée de vos réseaux avec segmentation, filtrage et surveillance en temps réel des flux de données.",
+    description: "Sécurisation de vos réseaux : segmentation, filtrage, liaisons VPN et Wi-Fi d'entreprise.",
     image: "/assets/securite_info.webp",
     features: [
-      "Segmentation réseau avancée",
+      "Segmentation du réseau",
       "VPN sécurisés site à site",
       "Filtrage web et contrôle d'accès",
       "WiFi d'entreprise sécurisé",
-      "Analyse comportementale du trafic"
+      "Maintenance du pare-feu sous contrat"
     ],
     benefits: [
-      "Isolation des menaces",
+      "Réseaux séparés",
       "Accès contrôlé",
-      "Visibilité totale"
+      "Liaisons chiffrées"
     ]
   },
   {
     id: "donnees",
     title: "Sécurité des Données",
-    description: "Protection et chiffrement de vos données sensibles avec sauvegarde sécurisée et plan de continuité d'activité.",
+    description: "Sauvegarde de vos données, dans vos locaux et à l'extérieur, et gestion des droits d'accès à vos dossiers.",
     image: "/assets/cloud.webp",
     features: [
-      "Chiffrement des données sensibles",
-      "Sauvegarde sécurisée externalisée",
-      "Plan de reprise d'activité (PRA)",
-      "Contrôle des accès granulaire",
-      "Archivage sécurisé long terme"
+      "Sauvegarde dans vos locaux",
+      "Sauvegarde externalisée",
+      "Suivi des sauvegardes sous contrat",
+      "Restauration de fichiers",
+      "Gestion des droits d'accès aux dossiers"
     ],
     benefits: [
-      "Données protégées",
-      "Récupération rapide",
-      "Conformité RGPD"
+      "Données sauvegardées",
+      "Sauvegardes suivies",
+      "Droits d'accès"
     ]
   }
 ];
@@ -80,40 +79,34 @@ const securityServices = [
 const securitySolutions = [
   {
     icon: <Shield />,
-    title: "Pare-feu NGFW",
-    description: "Protection réseau avancée avec inspection approfondie des paquets"
+    title: "Pare-feu",
+    description: "Fourniture, installation et maintenance sous contrat du pare-feu de votre réseau"
   },
   {
     icon: <Eye />,
-    title: "SIEM/SOC",
-    description: "Surveillance et analyse des événements de sécurité en temps réel"
+    title: "Supervision",
+    description: "Alertes sur les postes et serveurs suivis : disque presque plein, sauvegarde arrêtée, appareil hors ligne"
   },
   {
     icon: <Lock />,
-    title: "Chiffrement",
-    description: "Protection des données en transit et au repos"
+    title: "VPN",
+    description: "Accès à distance et liaisons chiffrées entre vos sites"
   },
   {
-    icon: <AlertTriangle />,
-    title: "Antivirus Pro",
-    description: "Protection endpoint avancée contre les malwares"
+    icon: <Bug />,
+    title: "Antivirus",
+    description: "Antivirus installé et renouvelé sur vos postes et vos serveurs"
   },
   {
-    icon: <ShieldCheck />,
-    title: "DLP",
-    description: "Prévention de la fuite de données sensibles"
+    icon: <Mail />,
+    title: "Antispam",
+    description: "Filtrage des courriels indésirables et des tentatives d'hameçonnage"
   },
   {
     icon: <Server />,
     title: "Sauvegarde",
-    description: "Solutions de sauvegarde et récupération sécurisées"
+    description: "Sauvegardes dans vos locaux et externalisées, suivies sous contrat"
   }
-];
-
-const statsData = [
-  { value: "24/7", label: "Monitoring", icon: <Eye /> },
-  { value: "0", label: "Failles majeures", icon: <Shield /> },
-  { value: "<15min", label: "Temps de réaction", icon: <Zap /> }
 ];
 
 const threatTypes = [
@@ -156,23 +149,6 @@ export default function Securite() {
         backgroundImage="/assets/securite.webp"
       />
 
-      {/* Stats Section */}
-      <ModernSection background="white" padding="lg">
-        <div className="grid sm:grid-cols-3 gap-6">
-          {statsData.map((stat, index) => (
-            <div key={index} className="text-center group">
-              <div className="inline-flex items-center justify-center w-16 h-16 bg-primary-100 rounded-2xl mb-4 group-hover:bg-primary-600 transition-colors duration-300">
-                <div className="text-primary-600 group-hover:text-white transition-colors duration-300">
-                  {stat.icon}
-                </div>
-              </div>
-              <div className="text-3xl lg:text-4xl font-bold text-slate-900 mb-2">{stat.value}</div>
-              <div className="text-slate-600 font-medium">{stat.label}</div>
-            </div>
-          ))}
-        </div>
-      </ModernSection>
-
       {/* Threats Section */}
       <ModernSection background="gray" padding="lg">
         <div className="text-center mb-12">
@@ -180,7 +156,7 @@ export default function Securite() {
             Menaces courantes
           </h2>
           <p className="text-slate-600">
-            Nous vous protégeons contre les principales cybermenaces
+            Les risques que nos solutions aident à réduire
           </p>
         </div>
 
@@ -208,7 +184,7 @@ export default function Securite() {
             Nos solutions de sécurité
           </h2>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-            Une approche multicouche pour une protection complète
+            Plusieurs protections qui se complètent
           </p>
         </div>
 
@@ -294,35 +270,6 @@ export default function Securite() {
         </div>
       </ModernSection>
 
-      {/* Partners Section */}
-      <ModernSection background="white" padding="lg">
-        <div className="text-center mb-12">
-          <h3 className="text-2xl font-bold text-slate-900 mb-4">
-            Nos partenaires sécurité
-          </h3>
-          <p className="text-slate-600">
-            Nous collaborons avec les leaders de la cybersécurité
-          </p>
-        </div>
-
-        <div className="flex justify-center">
-          <div className="grid grid-cols-1 gap-8 max-w-md">
-            <div className="flex items-center justify-center p-10 bg-white rounded-xl border border-slate-200 hover:border-slate-300 hover:shadow-xl transition-all duration-300 group min-h-[140px]">
-              <Image 
-                src="/assets/stormshield.webp" 
-                alt="Stormshield"
-                width={180}
-                height={80}
-                className="h-20 w-auto max-w-[180px] object-contain transition-all duration-300 group-hover:scale-105 group-hover:brightness-110"
-                style={{
-                  minWidth: "120px"
-                }}
-              />
-            </div>
-          </div>
-        </div>
-      </ModernSection>
-
       <AncrageLocal chemin="/securite" />
 
       {/* CTA Section */}
@@ -332,8 +279,8 @@ export default function Securite() {
             Sécurisez votre entreprise
           </h2>
           <p className="text-xl text-slate-300 mb-8 max-w-2xl mx-auto">
-            Bénéficiez d'un diagnostic gratuit et découvrez les vulnérabilités 
-            de votre infrastructure avant qu'il ne soit trop tard.
+            Parlez-nous de votre pare-feu, de votre antivirus et de vos sauvegardes : 
+            nous vous dirons ce qui mérite d'être renforcé, et dans quel ordre.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-stretch">
@@ -345,7 +292,7 @@ export default function Securite() {
               iconPosition="right"
               className="min-w-[200px] h-12"
             >
-              Consultation gratuite
+              Nous contacter
             </ModernButton>
             <ModernButton
               href="/audit-cybersecurite"
