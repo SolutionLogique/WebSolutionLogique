@@ -16,7 +16,6 @@ import {
   Server,
   CheckCircle,
   ArrowRight,
-  TrendingUp,
   Zap,
   Phone
 } from "lucide-react";
@@ -112,7 +111,6 @@ const securitySolutions = [
 ];
 
 const statsData = [
-  { value: "99.9%", label: "Disponibilité", icon: <TrendingUp /> },
   { value: "24/7", label: "Monitoring", icon: <Eye /> },
   { value: "0", label: "Failles majeures", icon: <Shield /> },
   { value: "<15min", label: "Temps de réaction", icon: <Zap /> }
@@ -160,7 +158,7 @@ export default function Securite() {
 
       {/* Stats Section */}
       <ModernSection background="white" padding="lg">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid sm:grid-cols-3 gap-6">
           {statsData.map((stat, index) => (
             <div key={index} className="text-center group">
               <div className="inline-flex items-center justify-center w-16 h-16 bg-primary-100 rounded-2xl mb-4 group-hover:bg-primary-600 transition-colors duration-300">
@@ -334,7 +332,7 @@ export default function Securite() {
             Sécurisez votre entreprise
           </h2>
           <p className="text-xl text-slate-300 mb-8 max-w-2xl mx-auto">
-            Bénéficiez d'un audit de sécurité gratuit et découvrez les vulnérabilités 
+            Bénéficiez d'un diagnostic gratuit et découvrez les vulnérabilités 
             de votre infrastructure avant qu'il ne soit trop tard.
           </p>
           

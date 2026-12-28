@@ -72,7 +72,7 @@ const logicielsData = [
 const formationsData = [
   {
     title: "Formation Comptabilité",
-    description: "Maîtrisez EBP Comptabilité en quelques heures avec nos formateurs certifiés",
+    description: "Maîtrisez EBP Comptabilité avec nos formateurs spécialisés",
     duration: "2 jours",
     level: "Débutant à avancé",
     href: "/ebpcomptabilite#formation",
@@ -89,31 +89,10 @@ const formationsData = [
   {
     title: "Formation Bâtiment",
     description: "Spécialisez-vous dans la gestion de projets BTP avec EBP Bâtiment",
-    duration: "3 jours",
+    duration: "2 jours",
     level: "Intermédiaire",
     href: "/ebpbatiment#formation",
     icon: <Building />
-  }
-];
-
-const testimonialsData = [
-  {
-    name: "Marie Dubois",
-    company: "Artisan Menuiserie",
-    content: "EBP Bâtiment a révolutionné ma gestion de chantiers. Gain de temps considérable !",
-    rating: 5
-  },
-  {
-    name: "Pierre Martin",
-    company: "Comptable indépendant",
-    content: "Interface intuitive, fonctionnalités complètes. Parfait pour mon cabinet.",
-    rating: 5
-  },
-  {
-    name: "Sophie Laurent",
-    company: "Commerce de détail",
-    content: "La gestion des stocks en temps réel m'a fait économiser des milliers d'euros.",
-    rating: 5
   }
 ];
 
@@ -324,7 +303,7 @@ export default function Logiciels() {
               Formations EBP
             </h2>
             <p className="text-xl text-slate-600 max-w-3xl mx-auto">
-              Développez vos compétences avec nos formations personnalisées dispensées par des experts certifiés
+              Développez vos compétences avec nos formations personnalisées dispensées par nos formateurs
             </p>
           </div>
 
@@ -360,7 +339,7 @@ export default function Logiciels() {
                     "Formations individuelles ou en groupe",
                     "Dans nos locaux ou sur site",
                     "Programme adapté à vos besoins",
-                    "Formateurs certifiés EBP"
+                    "Formateurs spécialisés EBP"
                   ].map((item, index) => (
                     <div key={index} className="flex items-center space-x-3">
                       <CheckCircle className="w-5 h-5 text-green-400 flex-shrink-0" />
@@ -392,35 +371,10 @@ export default function Logiciels() {
         </ModernSection>
       )}
 
-      {/* Testimonials */}
-      <ModernSection background="gray" padding="lg">
-        <div className="text-center mb-12">
-          <h3 className="text-3xl font-bold text-slate-900 mb-4">
-            Ce que disent nos clients
-          </h3>
-          <p className="text-slate-600">
-            Plus de 1000 entreprises nous font confiance
-          </p>
-        </div>
-
-        <div className="grid md:grid-cols-3 gap-8">
-          {testimonialsData.map((testimonial, index) => (
-            <div key={index} className="bg-white p-6 rounded-2xl shadow-lg">
-              <div className="flex items-center mb-4">
-                {[...Array(testimonial.rating)].map((_, i) => (
-                  <Star key={i} className="w-5 h-5 text-yellow-400 fill-current" />
-                ))}
-              </div>
-              <blockquote className="text-slate-700 mb-4 italic">
-                "{testimonial.content}"
-              </blockquote>
-              <div>
-                <div className="font-semibold text-slate-900">{testimonial.name}</div>
-                <div className="text-slate-600 text-sm">{testimonial.company}</div>
-              </div>
-            </div>
-          ))}
-        </div>
+      <ModernSection background="gray" padding="md">
+        <p className="text-center text-3xl font-bold text-slate-900">
+          Plus de 500 entreprises accompagnées
+        </p>
       </ModernSection>
 
       <AncrageLocal chemin="/logiciels" />

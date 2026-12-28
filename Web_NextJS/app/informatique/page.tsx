@@ -70,7 +70,6 @@ const servicesData = [
       "Stockage cloud évolutif accessible partout"
     ],
     benefits: [
-      "Disponibilité 99.9%",
       "Données sécurisées",
       "Accès universel"
     ]
@@ -80,7 +79,6 @@ const servicesData = [
 const statsData = [
   { value: "30+", label: "Années d'expérience", icon: <Star /> },
   { value: "500+", label: "Entreprises accompagnées", icon: <Users /> },
-  { value: "99.9%", label: "Disponibilité garantie", icon: <CheckCircle /> },
   { value: "8h30-17h30", label: "Support technique", icon: <Shield /> }
 ];
 
@@ -110,7 +108,7 @@ export default function Informatique() {
 
       {/* Stats Section */}
       <ModernSection background="white" padding="lg">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid sm:grid-cols-3 gap-8">
           {statsData.map((stat, index) => (
             <div key={index} className="text-center group">
               <div className="inline-flex items-center justify-center w-16 h-16 bg-primary-100 rounded-2xl mb-4 group-hover:bg-primary-600 transition-colors duration-300">

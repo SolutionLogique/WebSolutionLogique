@@ -56,7 +56,7 @@ export default function EBPGestionCo() {
         titre: "Formation EBP Gestion Commerciale",
         description:
           "Apprenez à maîtriser toutes les fonctionnalités d'EBP Gestion Commerciale pour gérer efficacement vos ventes, achats, stocks et relations clients. Une formation complète pour transformer votre approche commerciale.",
-        duree: "3 jours",
+        duree: "2 jours",
         niveau: "Débutant à confirmé",
         prix: "Sur devis",
         pdfUrl: "/assets/Programme_GestionCommerciale_NivInitial.pdf",

@@ -60,8 +60,8 @@ const FAQ_SUR_PLACE_OU_A_DISTANCE: QuestionReponse = {
    branche seo/geo-llms-2411) : audit de cybersecurite, sur-mesure,
    applications, IA, logiciels EBP. Chaque reponse reprend un texte deja
    affiche sur la page elle-meme (source citee au-dessus de chaque question).
-   Aucun prix, aucune duree de formation (2 jours sur /logiciels, 3 jours sur
-   les pages EBP : a trancher par la direction), aucune certification. */
+   Aucun prix, aucune duree de formation (2 jours partout
+   depuis le 28/12/2026, comme les programmes PDF), aucune certification. */
 
 const FAQ_HORAIRES: QuestionReponse = {
   question: "Quand peut-on joindre le support ?",

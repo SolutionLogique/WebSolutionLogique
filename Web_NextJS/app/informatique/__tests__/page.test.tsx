@@ -342,7 +342,6 @@ describe("Informatique Component", () => {
       render(<Informatique />);
       expect(screen.getByText('30+')).toBeInTheDocument();
       expect(screen.getByText('500+')).toBeInTheDocument();
-      expect(screen.getByText('99.9%')).toBeInTheDocument();
       expect(screen.getAllByText('24/7')[0]).toBeInTheDocument();
     });
 
@@ -350,7 +349,6 @@ describe("Informatique Component", () => {
       render(<Informatique />);
       expect(screen.getByText(/Années d'expérience/)).toBeInTheDocument();
       expect(screen.getByText(/Entreprises accompagnées/)).toBeInTheDocument();
-      expect(screen.getByText(/Disponibilité garantie/)).toBeInTheDocument();
       expect(screen.getByText(/Support technique/)).toBeInTheDocument();
     });
   });
