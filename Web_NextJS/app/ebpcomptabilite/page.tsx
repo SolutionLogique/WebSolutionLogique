@@ -56,7 +56,7 @@ export default function EBPComptabilite() {
         titre: "Formation EBP Comptabilité",
         description:
           "Notre formation EBP Comptabilité vous permettra d'acquérir une maîtrise complète du logiciel. De la saisie des écritures à l'édition des états comptables, vous apprendrez toutes les fonctionnalités essentielles pour une gestion comptable efficace.",
-        duree: "3 jours",
+        duree: "2 jours",
         niveau: "Débutant à intermédiaire",
         prix: "Sur devis",
         pdfUrl: "/assets/Programme_Comptabilite_NivInitial.pdf",

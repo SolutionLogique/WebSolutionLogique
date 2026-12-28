@@ -58,7 +58,7 @@ export default function EBPBatiment() {
         titre: "Formation EBP Gestion Bâtiment",
         description:
           "Formation spécialisée pour les professionnels du BTP. Apprenez à gérer efficacement vos devis, chantiers, planning et facturation avec EBP Bâtiment. Une solution complète adaptée aux spécificités du secteur.",
-        duree: "3 jours",
+        duree: "2 jours",
         niveau: "Spécialisé BTP",
         prix: "Sur devis",
         pdfUrl: "/assets/Programme_GestionBatiment_NivInitial.pdf",

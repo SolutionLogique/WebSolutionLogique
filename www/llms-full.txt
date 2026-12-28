@@ -287,7 +287,7 @@ Oui : tests d'intrusion externe, applicatif et interne, sous mandat écrit et su
 
 #### Sécurisez votre entreprise
 
-Bénéficiez d'un audit de sécurité gratuit et découvrez les vulnérabilités de votre infrastructure avant qu'il ne soit trop tard.
+Bénéficiez d'un diagnostic gratuit et découvrez les vulnérabilités de votre infrastructure avant qu'il ne soit trop tard.
 
 ## Téléphonie IP et réseaux
 
@@ -378,7 +378,7 @@ Oui. Chez Solution Logique, le même interlocuteur suit votre réseau, vos poste
 
 #### Optimisez vos communications
 
-Contactez nos experts télécom pour un audit gratuit et découvrez comment réduire vos coûts tout en améliorant vos communications.
+Contactez nos experts télécom pour un diagnostic gratuit et découvrez comment réduire vos coûts tout en améliorant vos communications.
 
 ## Télémaintenance
 
@@ -1151,9 +1151,7 @@ Conforme aux normes françaises
 
 Interface simple et moderne
 
-##### Ce que disent nos clients
-
-Plus de 1000 entreprises nous font confiance
+Plus de 500 entreprises accompagnées
 
 #### Votre partenaire EBP à Annecy
 
@@ -1226,7 +1224,7 @@ Notre formation EBP Comptabilité vous permettra d'acquérir une maîtrise compl
 
 **Durée**
 
-3 jours
+2 jours
 
 **Niveau**
 
@@ -1339,7 +1337,7 @@ Apprenez à maîtriser toutes les fonctionnalités d'EBP Gestion Commerciale pou
 
 **Durée**
 
-3 jours
+2 jours
 
 **Niveau**
 
@@ -1452,7 +1450,7 @@ Formation spécialisée pour les professionnels du BTP. Apprenez à gérer effic
 
 **Durée**
 
-3 jours
+2 jours
 
 **Niveau**
 

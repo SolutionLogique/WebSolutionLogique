@@ -118,8 +118,6 @@ describe("Page Informatique", () => {
     expect(screen.getByText('Années d\'expérience')).toBeInTheDocument();
     expect(screen.getByText('500+')).toBeInTheDocument();
     expect(screen.getByText('Entreprises accompagnées')).toBeInTheDocument();
-    expect(screen.getByText('99.9%')).toBeInTheDocument();
-    expect(screen.getByText('Disponibilité garantie')).toBeInTheDocument();
     expect(screen.getByText('24/7')).toBeInTheDocument();
     expect(screen.getByText('Support technique')).toBeInTheDocument();
   });

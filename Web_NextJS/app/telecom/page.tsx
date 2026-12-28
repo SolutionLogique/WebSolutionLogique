@@ -67,7 +67,6 @@ const operatorPartners = [
 ];
 
 const statsData = [
-  { value: "99.9%", label: "Disponibilité réseau", icon: <Signal /> },
   { value: "8h30-17h30", label: "Support technique", icon: <Headphones /> },
   { value: "200+", label: "Entreprises connectées", icon: <Users /> },
   { value: "<4h ", label: "Temps d'intervention (en heures ouvrées)", icon: <Clock /> }
@@ -125,7 +124,7 @@ export default function Telecom() {
 
       {/* Stats Section */}
       <ModernSection background="white" padding="md">
-        <div className="grid grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid sm:grid-cols-3 gap-8">
           {statsData.map((stat, index) => (
             <div key={index} className="text-center group">
               <div className="inline-flex items-center justify-center w-16 h-16 bg-primary-100 rounded-2xl mb-4 group-hover:bg-primary-600 transition-colors duration-300">
@@ -265,7 +264,7 @@ export default function Telecom() {
             Optimisez vos communications
           </h2>
           <p className="text-xl text-slate-300 mb-8 max-w-2xl mx-auto">
-            Contactez nos experts télécom pour un audit gratuit et découvrez comment réduire 
+            Contactez nos experts télécom pour un diagnostic gratuit et découvrez comment réduire 
             vos coûts tout en améliorant vos communications.
           </p>
           
