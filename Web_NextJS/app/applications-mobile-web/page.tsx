@@ -60,7 +60,7 @@ const REALISATIONS = [
     contexte: "Organisation professionnelle de santé",
     titre: "Plateforme de planning de garde",
     texte:
-      "Plusieurs centaines de praticiens consultent leurs gardes, confirment leur présence et échangent leurs créneaux entre eux, avec une carte publique pour les patients.",
+      "Plusieurs centaines de praticiens y sont inscrits : ils peuvent consulter leurs gardes, confirmer leur présence et échanger leurs créneaux entre eux. Une carte publique informe les patients.",
     points: ["Application web responsive", "Import des fichiers existants", "En production"],
   },
   {
@@ -76,7 +76,7 @@ const REALISATIONS = [
 const ETAPES = [
   { n: "01", titre: "On part du terrain", texte: "Nous observons qui saisit quoi, où, et à quel moment la donnée se perd aujourd'hui." },
   { n: "02", titre: "On regarde votre ERP", texte: "Ce qu'il sait exposer, ce qu'il faut synchroniser, ce qui doit rester en lecture seule." },
-  { n: "03", titre: "On livre un premier écran", texte: "Un parcours utile en quelques semaines, testé par vos équipes avant d'aller plus loin." },
+  { n: "03", titre: "On livre un premier écran", texte: "Un premier parcours utile, testé par vos équipes avant d'aller plus loin." },
   { n: "04", titre: "On fait évoluer", texte: "Nouveaux écrans, nouveaux utilisateurs, maintenance et mises à jour dans la durée." },
 ];
 

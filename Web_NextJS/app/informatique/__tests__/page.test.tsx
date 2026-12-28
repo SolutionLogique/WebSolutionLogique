@@ -73,16 +73,16 @@ describe("Informatique Component", () => {
 
     test("devrait afficher les descriptions des services", () => {
       render(<Informatique />);
-      expect(screen.getAllByText(/Solutions complètes pour votre infrastructure informatique/)[0]).toBeInTheDocument();
+      expect(screen.getAllByText(/votre infrastructure fournie, installée et maintenue/)[0]).toBeInTheDocument();
       expect(screen.getByText(/Un environnement de travail optimisé et sécurisé/)).toBeInTheDocument();
-      expect(screen.getByText(/Solutions cloud complètes avec sauvegarde automatique/)).toBeInTheDocument();
+      expect(screen.getByText(/Sauvegarde externalisée, hébergement de sites web/)).toBeInTheDocument();
     });
 
     test("devrait afficher les fonctionnalités de chaque service", () => {
       render(<Informatique />);
-      expect(screen.getAllByText(/Matériel informatique dernière génération/)[0]).toBeInTheDocument();
+      expect(screen.getAllByText(/Matériel informatique fourni et installé/)[0]).toBeInTheDocument();
       expect(screen.getByText(/Configuration et optimisation des postes de travail/)).toBeInTheDocument();
-      expect(screen.getByText(/Sauvegarde automatique externalisée dans le cloud/)).toBeInTheDocument();
+      expect(screen.getByText('Sauvegarde externalisée')).toBeInTheDocument();
     });
   });
 
@@ -216,7 +216,7 @@ describe("Informatique Component", () => {
       render(<Informatique />);
       // Vérifier la présence de fonctionnalités spécifiques
       expect(screen.getAllByText(/Matériel informatique/)[0]).toBeInTheDocument();
-      expect(screen.getAllByText(/Serveurs haute performance/)[0]).toBeInTheDocument();
+      expect(screen.getAllByText(/Serveurs et stockage en réseau/)[0]).toBeInTheDocument();
     });
 
     test("devrait afficher les types d'intervention", () => {
@@ -229,7 +229,7 @@ describe("Informatique Component", () => {
     test("devrait mentionner la zone géographique ou les modalités", () => {
       render(<Informatique />);
       expect(screen.getByText(/Support technique/)).toBeInTheDocument();
-      expect(screen.getAllByText(/24\/7/)[0]).toBeInTheDocument();
+      expect(screen.getAllByText(/8h30-17h30/)[0]).toBeInTheDocument();
     });
 
     test("devrait mentionner les technologies et partenaires", () => {
@@ -342,7 +342,7 @@ describe("Informatique Component", () => {
       render(<Informatique />);
       expect(screen.getByText('30+')).toBeInTheDocument();
       expect(screen.getByText('500+')).toBeInTheDocument();
-      expect(screen.getAllByText('24/7')[0]).toBeInTheDocument();
+      expect(screen.getAllByText('8h30-17h30')[0]).toBeInTheDocument();
     });
 
     test("devrait afficher les labels des statistiques", () => {

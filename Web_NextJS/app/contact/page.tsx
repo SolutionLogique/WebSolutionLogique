@@ -203,7 +203,7 @@ export default function Contact() {
               <div className="mt-8">
                 <Image
                   className="rounded-xl shadow-md w-full"
-                  alt="Bureau de Solution Logique Informatique"
+                  alt=""
                   src="/assets/data.png"
                   width={500}
                   height={300}

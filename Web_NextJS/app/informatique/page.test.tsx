@@ -118,7 +118,7 @@ describe("Page Informatique", () => {
     expect(screen.getByText('Années d\'expérience')).toBeInTheDocument();
     expect(screen.getByText('500+')).toBeInTheDocument();
     expect(screen.getByText('Entreprises accompagnées')).toBeInTheDocument();
-    expect(screen.getByText('24/7')).toBeInTheDocument();
+    expect(screen.getByText('8h30-17h30')).toBeInTheDocument();
     expect(screen.getByText('Support technique')).toBeInTheDocument();
   });
 
@@ -153,13 +153,13 @@ describe("Page Informatique", () => {
     render(<Informatique />);
     
     // Utiliser getAllByText pour gérer les éléments multiples
-    const infrastructureDescriptions = screen.getAllByText(/Solutions complètes pour votre infrastructure informatique/);
+    const infrastructureDescriptions = screen.getAllByText(/votre infrastructure fournie, installée et maintenue/);
     expect(infrastructureDescriptions[0]).toBeInTheDocument();
     
     const environmentDescriptions = screen.getAllByText(/Un environnement de travail optimisé et sécurisé/);
     expect(environmentDescriptions[0]).toBeInTheDocument();
     
-    const cloudDescriptions = screen.getAllByText(/Solutions cloud complètes avec sauvegarde automatique/);
+    const cloudDescriptions = screen.getAllByText(/Sauvegarde externalisée, hébergement de sites web/);
     expect(cloudDescriptions[0]).toBeInTheDocument();
   });
 });

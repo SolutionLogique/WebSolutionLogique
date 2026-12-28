@@ -244,8 +244,8 @@ export function EBPTemplate({
             <div className={`inline-flex items-center justify-center w-16 h-16 ${currentColors.bg} rounded-2xl mb-4`}>
               <Shield className={`w-8 h-8 ${currentColors.accent}`} />
             </div>
-            <h4 className="font-semibold text-slate-900 mb-2">Fiable et sécurisé</h4>
-            <p className="text-slate-600 text-sm">Solutions éprouvées depuis plus de 30 ans</p>
+            <h4 className="font-semibold text-slate-900 mb-2">Éditeur français</h4>
+            <p className="text-slate-600 text-sm">EBP édite des logiciels de gestion depuis 1984</p>
           </div>
 
           <div className="text-center">

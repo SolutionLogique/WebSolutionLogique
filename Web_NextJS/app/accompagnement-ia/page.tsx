@@ -72,7 +72,7 @@ const EXEMPLES = [
     titre: "Des appels transcrits et rattachés au client",
     texte:
       "Les appels téléphoniques sont transcrits, résumés et rangés sur la fiche du client. Plus besoin de reprendre ses notes pour savoir ce qui a été dit.",
-    garde: "Transcription effectuée sur nos serveurs, pas chez un tiers.",
+    garde: "La transcription se fait sur nos serveurs ; le résumé est écrit par un modèle d'IA en ligne.",
   },
   {
     icon: TrendingUp,

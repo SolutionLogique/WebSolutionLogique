@@ -16,60 +16,59 @@ import {
   Headphones,
   ArrowRight,
   CheckCircle,
-  Users,
-  Clock
+  Building2
 } from "lucide-react";
 
 const telecomServices = [
   {
     id: "telephonie",
-    title: "Téléphonie fixe et mobile",
+    title: "Téléphonie d'entreprise",
     description: "Solutions complètes de téléphonie moderne pour optimiser vos communications d'entreprise avec la technologie IP.",
     image: "/assets/telephonie.webp",
     features: [
       "Téléphonie IP moderne et évolutive",
-      "Trunks SIP haute qualité",
-      "Applications softphone mobiles",
-      "Forfaits 4G et 5G professionnels",
+      "Trunks SIP",
+      "Softphone sur ordinateur et sur mobile",
+      "Maintenance de la téléphonie sous contrat",
       "Solutions multi-sites intégrées"
     ],
     benefits: [
-      "Réduction des coûts",
-      "Mobilité accrue",
-      "Qualité premium"
+      "Postes fixes",
+      "Application mobile",
+      "Support à Annecy"
     ]
   },
   {
     id: "connectivite",
     title: "Connectivité et réseaux",
-    description: "Infrastructure réseau professionnelle pour assurer une connectivité optimale et sécurisée entre tous vos sites.",
+    description: "Accès internet, Wi-Fi et liaisons entre vos sites, installés et maintenus.",
     image: "/assets/connectivité.webp",
     features: [
       "Interconnexion de sites sécurisée",
-      "Accès Internet haute performance",
+      "Accès internet par fibre",
       "Réseaux WiFi professionnels",
-      "Fibre optique et SDSL",
-      "Redondance et haute disponibilité"
+      "Accès internet 4G, en principal ou en secours",
+      "Matériel réseau installé et maintenu"
     ],
     benefits: [
-      "Performance garantie",
+      "Fibre ou 4G",
       "Sécurité renforcée",
       "Évolutivité"
     ]
   }
 ];
 
-const operatorPartners = [
-  { name: "Orange", description: "Fibre et solutions mobiles" },
-  { name: "SFR", description: "Connectivité entreprise" },
-  { name: "Bouygues", description: "Réseaux et téléphonie" },
-  { name: "Free Pro", description: "Solutions économiques" }
+/* Operateurs des liens factures a des clients depuis fin 2024 */
+const operateurs = [
+  { name: "Orange", description: "Fibre et 4G" },
+  { name: "Bouygues", description: "Fibre" },
+  { name: "SFR", description: "Fibre" },
+  { name: "Covage", description: "Fibre" }
 ];
 
 const statsData = [
   { value: "8h30-17h30", label: "Support technique", icon: <Headphones /> },
-  { value: "200+", label: "Entreprises connectées", icon: <Users /> },
-  { value: "<4h ", label: "Temps d'intervention (en heures ouvrées)", icon: <Clock /> }
+  { value: "1990", label: "Création de l'entreprise", icon: <Building2 /> }
 ];
 
 const telecomSolutions = [
@@ -81,17 +80,17 @@ const telecomSolutions = [
   {
     icon: <Router />,
     title: "Trunk SIP",
-    description: "Liaisons SIP professionnelles pour optimiser vos communications"
+    description: "Vos lignes téléphoniques par internet, avec vos numéros"
   },
   {
     icon: <Smartphone />,
     title: "Softphone",
-    description: "Applications mobiles pour téléphoner depuis n'importe où"
+    description: "Téléphoner avec le numéro de l'entreprise depuis un ordinateur ou un mobile"
   },
   {
     icon: <Signal />,
-    title: "4G/5G Pro",
-    description: "Forfaits mobiles professionnels avec data illimitée"
+    title: "Accès 4G",
+    description: "Accès internet par le réseau mobile, en principal ou en secours"
   },
   {
     icon: <Network />,
@@ -101,7 +100,7 @@ const telecomSolutions = [
   {
     icon: <Wifi />,
     title: "WiFi Pro",
-    description: "Réseaux sans fil professionnels haute performance et sécurisés"
+    description: "Bornes Wi-Fi professionnelles, installées et maintenues"
   }
 ];
 
@@ -124,7 +123,7 @@ export default function Telecom() {
 
       {/* Stats Section */}
       <ModernSection background="white" padding="md">
-        <div className="grid sm:grid-cols-3 gap-8">
+        <div className="mx-auto grid max-w-3xl gap-8 sm:grid-cols-2">
           {statsData.map((stat, index) => (
             <div key={index} className="text-center group">
               <div className="inline-flex items-center justify-center w-16 h-16 bg-primary-100 rounded-2xl mb-4 group-hover:bg-primary-600 transition-colors duration-300">
@@ -232,24 +231,24 @@ export default function Telecom() {
         </div>
       </ModernSection>
 
-      {/* Partners Section */}
+      {/* Operateurs */}
       <ModernSection background="gray" padding="md">
         <div className="text-center mb-8">
           <h3 className="text-2xl font-bold text-slate-900 mb-4">
-            Nos partenaires opérateurs
+            Les opérateurs de vos accès internet
           </h3>
           <p className="text-slate-600">
-            Nous collaborons avec les meilleurs opérateurs français
+            Le lien dépend de votre adresse : nous l'installons sur l'un de ces réseaux
           </p>
         </div>
 
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-6">
-          {operatorPartners.map((partner, index) => (
+          {operateurs.map((operateur, index) => (
             <div key={index} className="bg-white p-6 rounded-xl text-center shadow-sm hover:shadow-lg transition-all duration-300 group">
               <div className="text-xl font-bold text-slate-900 mb-2 group-hover:text-primary-600 transition-colors duration-300">
-                {partner.name}
+                {operateur.name}
               </div>
-              <p className="text-slate-600 text-sm">{partner.description}</p>
+              <p className="text-slate-600 text-sm">{operateur.description}</p>
             </div>
           ))}
         </div>
@@ -264,8 +263,8 @@ export default function Telecom() {
             Optimisez vos communications
           </h2>
           <p className="text-xl text-slate-300 mb-8 max-w-2xl mx-auto">
-            Contactez nos experts télécom pour un diagnostic gratuit et découvrez comment réduire 
-            vos coûts tout en améliorant vos communications.
+            Contactez-nous pour faire le point sur vos lignes, vos numéros 
+            et vos accès internet.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-stretch">
@@ -277,7 +276,7 @@ export default function Telecom() {
               iconPosition="right"
               className="min-w-[200px] h-12"
             >
-              Consultation gratuite
+              Nous contacter
             </ModernButton>
             <ModernButton 
               href="tel:0450640233"

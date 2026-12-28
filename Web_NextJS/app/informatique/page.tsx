@@ -24,18 +24,18 @@ const servicesData = [
   {
     id: "infrastructure",
     title: "Infrastructure IT",
-    description: "Solutions complètes pour votre infrastructure informatique avec du matériel performant et des serveurs haute disponibilité.",
+    description: "Serveurs, stockage, réseau et liaisons entre sites : votre infrastructure fournie, installée et maintenue.",
     icon: <Server />,
     features: [
-      "Matériel informatique dernière génération",
-      "Serveurs haute performance et stockage sécurisé", 
+      "Matériel informatique fourni et installé",
+      "Serveurs et stockage en réseau (NAS)", 
       "Interconnexion de sites multiples",
-      "Virtualisation avancée des infrastructures",
-      "Monitoring et supervision 24/7"
+      "Virtualisation de serveurs",
+      "Supervision des serveurs et des postes"
     ],
     benefits: [
       "Performance optimisée",
-      "Évolutivité garantie",
+      "Évolutivité",
       "Sécurité renforcée"
     ]
   },
@@ -46,13 +46,13 @@ const servicesData = [
     icon: <Monitor />,
     features: [
       "Configuration et optimisation des postes de travail",
-      "Protection antivirus et anti-malware avancée",
+      "Protection antivirus des postes",
       "Gestion centralisée des accès et authentification",
-      "Outils de collaboration moderne (Teams, Slack, etc.)",
-      "Support et maintenance proactive"
+      "Microsoft 365 et Teams",
+      "Support et maintenance sous contrat"
     ],
     benefits: [
-      "Productivité maximale",
+      "Postes maintenus",
       "Sécurité renforcée", 
       "Collaboration fluide"
     ]
@@ -60,18 +60,19 @@ const servicesData = [
   {
     id: "hebergement",
     title: "Hébergement & Cloud",
-    description: "Solutions cloud complètes avec sauvegarde automatique et hébergement web professionnel haute performance.",
+    description: "Sauvegarde externalisée, hébergement de sites web et messagerie professionnelle.",
     icon: <Cloud />,
     features: [
-      "Sauvegarde automatique externalisée dans le cloud",
-      "Solutions de sauvegarde locale pour récupération rapide",
-      "Hébergement web haute performance et disponibilité",
-      "Messagerie professionnelle complète et sécurisée",
-      "Stockage cloud évolutif accessible partout"
+      "Sauvegarde externalisée",
+      "Sauvegarde dans vos locaux",
+      "Hébergement et maintenance de sites web",
+      "Messagerie professionnelle",
+      "Stockage en ligne avec Microsoft 365"
     ],
     benefits: [
-      "Données sécurisées",
-      "Accès universel"
+      "Données sauvegardées",
+      "Accès à distance",
+      "Messagerie suivie"
     ]
   }
 ];
@@ -82,11 +83,12 @@ const statsData = [
   { value: "8h30-17h30", label: "Support technique", icon: <Shield /> }
 ];
 
-const partnersLogos = [
+/* Marques lues dans les factures d'achat et de vente : rien ici qui ne soit vendu */
+const marques = [
   { name: "Dell", logo: "/assets/dell.webp" },
   { name: "Lenovo", logo: "/assets/lenovo.webp" },
-  { name: "VMware", logo: "/assets/vmware.webp" },
-  { name: "Stormshield", logo: "/assets/stormshield.webp" }
+  { name: "Kyocera", logo: "/assets/kyocera.webp" },
+  { name: "3CX", logo: "/assets/3cx.webp" }
 ];
 
 export default function Informatique() {
@@ -194,23 +196,23 @@ export default function Informatique() {
         </div>
       </ModernSection>
 
-      {/* Partners Section */}
+      {/* Marques */}
       <ModernSection background="white" padding="lg">
         <div className="text-center mb-12">
           <h3 className="text-2xl font-bold text-slate-900 mb-4">
-            Nos partenaires technologiques
+            Marques que nous installons
           </h3>
           <p className="text-slate-600">
-            Nous travaillons avec les leaders du marché
+            Postes, serveurs, impression et téléphonie
           </p>
         </div>
 
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-8 items-center">
-          {partnersLogos.map((partner, index) => (
+          {marques.map((marque, index) => (
             <div key={index} className="flex items-center justify-center p-8 bg-white rounded-xl border border-slate-200 hover:border-slate-300 hover:shadow-xl transition-all duration-300 group min-h-[120px]">
               <Image 
-                src={partner.logo} 
-                alt={partner.name}
+                src={marque.logo} 
+                alt={marque.name}
                 width={140}
                 height={64}
                 className="h-16 w-auto max-w-[140px] object-contain transition-all duration-300 group-hover:scale-105 group-hover:brightness-110"
@@ -232,7 +234,7 @@ export default function Informatique() {
             Prêt à transformer votre IT ?
           </h2>
           <p className="text-xl text-slate-300 mb-8 max-w-2xl mx-auto">
-            Contactez nos experts pour une consultation gratuite et découvrez comment optimiser votre infrastructure.
+            Parlez-nous de vos postes, de vos serveurs et de votre réseau : nous vous dirons ce qui mérite d'être fait, et dans quel ordre.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-stretch">
@@ -244,7 +246,7 @@ export default function Informatique() {
               iconPosition="right"
               className="min-w-[200px] h-12"
             >
-              Consultation gratuite
+              Nous contacter
             </ModernButton>
             <ModernButton 
               href="tel:0450640233"

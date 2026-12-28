@@ -43,7 +43,7 @@ function FinalCTA() {
               Parlons de votre <span className="text-primary-600">projet</span>
             </h2>
             <p className="mb-8 max-w-lg text-lg leading-relaxed text-sand-600">
-              Un diagnostic gratuit de votre système informatique, sans engagement.
+              Décrivez-nous votre système informatique et ce qui vous gêne.
               Nous vous dirons ce qui mérite d&apos;être fait, et dans quel ordre.
             </p>
 

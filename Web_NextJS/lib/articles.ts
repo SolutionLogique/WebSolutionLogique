@@ -311,7 +311,7 @@ export const ARTICLES: Article[] = [
       "Depuis le 1er septembre 2026, toutes les entreprises doivent pouvoir recevoir des factures électroniques. Les PME et les micro-entreprises devront aussi les émettre au 1er septembre 2027. Le calendrier, les obligations, et comment préparer ses logiciels et ses équipes.",
     theme: "Logiciels de gestion",
     datePublication: "2026-10-30",
-    dateModification: "2026-11-25",
+    dateModification: "2026-12-28",
     blocs: [
       { type: "h2", texte: "Le calendrier en vigueur" },
       {
@@ -322,7 +322,7 @@ export const ARTICLES: Article[] = [
       {
         type: "p",
         texte:
-          "Pour les PME et les micro-entreprises, l'obligation d'émettre arrive au 1er septembre 2027, en même temps que la transmission des données (l'e-reporting). L'administration fiscale parle d'un « maintien du calendrier légal » : aucune page officielle ne fait état d'un report. Le 3 novembre 2026, l'Assemblée nationale a bien adopté un amendement qui en exemptait les PME, les micro-entreprises et les exploitants agricoles, mais elle a rejeté le lendemain le projet de loi de finances pour 2027 en première lecture. Le Sénat examine à son tour le texte, et un amendement visant les micro-entreprises et les exploitants agricoles y a été déposé le 21 novembre. Tant qu'une loi ne le change pas, ce calendrier s'applique. Une entreprise peut aussi passer à l'émission électronique avant son échéance si elle le souhaite.",
+          "Pour les PME et les micro-entreprises, l'obligation d'émettre arrive au 1er septembre 2027, en même temps que la transmission des données (l'e-reporting). L'administration fiscale parle d'un « maintien du calendrier légal » : aucune page officielle ne fait état d'un report. Le 3 novembre 2026, l'Assemblée nationale a bien adopté un amendement qui en exemptait les PME, les micro-entreprises et les exploitants agricoles, mais elle a rejeté le lendemain le projet de loi de finances pour 2027 en première lecture. Le texte définitif du budget, adopté le 18 décembre 2026 et soumis depuis au Conseil constitutionnel, ne contient aucune disposition sur la facture électronique : ce calendrier s'applique. Une entreprise peut aussi passer à l'émission électronique avant son échéance si elle le souhaite.",
       },
       {
         type: "encadre",
@@ -404,11 +404,18 @@ export const ARTICLES: Article[] = [
       {
         type: "encadre",
         texte:
-          "Article à jour au 25 novembre 2026. Les versions et les conditions des éditeurs évoluent : les notes de version de votre logiciel font foi.",
+          "Calendrier vérifié le 28 décembre 2026 ; le reste de l'article est à jour au 25 novembre 2026. Les versions et les conditions des éditeurs évoluent : les notes de version de votre logiciel font foi.",
       },
     ],
     services: ["/developpement-sur-mesure", "/telemaintenance", "/logiciels"],
     sources: [
+      {
+        titre: "Projet de loi de finances pour 2027, texte définitif adopté (T.A. n° 413)",
+        editeur: "Assemblée nationale",
+        url: "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0413_texte-adopte-provisoire",
+        datePage: "2026-12-18",
+        consultee: "2026-12-28",
+      },
       {
         titre: "À partir de quand suis-je concerné par la réforme de la facturation électronique ?",
         editeur: "impots.gouv.fr",
@@ -1202,7 +1209,7 @@ export const ARTICLES: Article[] = [
       {
         type: "encadre",
         texte:
-          "À savoir avant la fin de l'année : Microsoft a annoncé que l'envoi de mails par un appareil avec une simple adresse et un mot de passe (l'authentification de base de SMTP AUTH) sera désactivé par défaut fin décembre 2026 pour les organisations Microsoft 365 existantes. L'administrateur pourra encore le réactiver ; la date de suppression définitive sera annoncée au second semestre 2027. Si votre copieur envoie ses scans de cette façon, faites vérifier son réglage : l'authentification moderne (OAuth) devient la méthode prise en charge, et Microsoft décrit d'autres méthodes d'envoi, comme le relais par un connecteur.",
+          "À savoir : Microsoft a annoncé que l'envoi de mails par un appareil avec une simple adresse et un mot de passe (l'authentification de base de SMTP AUTH) sera désactivé par défaut fin décembre 2026 pour les organisations Microsoft 365 existantes. L'administrateur pourra encore le réactiver ; la date de suppression définitive sera annoncée au second semestre 2027. Si votre copieur envoie ses scans de cette façon, faites vérifier son réglage : l'authentification moderne (OAuth) devient la méthode prise en charge, et Microsoft décrit d'autres méthodes d'envoi, comme le relais par un connecteur.",
       },
       { type: "h2", texte: "Ce qu'il ne faut pas faire" },
       {
@@ -1222,7 +1229,7 @@ export const ARTICLES: Article[] = [
           "L'imprimante a disparu de tous les postes, ou l'impression passe par un serveur.",
           "Le Spouleur d'impression doit être relancé, ou le pilote réinstallé.",
           "Le réglage du copieur est à reprendre : compte d'envoi, carnet d'adresses, dossier de destination, signature SMB, microprogramme.",
-          "Un réglage Microsoft 365 est à faire par l'administrateur : envoi authentifié de la boîte du copieur, connecteur de relais, passage à une autre méthode d'envoi avant la fin de 2026.",
+          "Un réglage Microsoft 365 est à faire par l'administrateur : envoi authentifié de la boîte du copieur, connecteur de relais, passage à une autre méthode d'envoi.",
           "Une exception de pare-feu ou d'antivirus est à créer pour le copieur.",
         ],
       },

@@ -49,18 +49,18 @@ const servicesData = [
       "Restez connectés grâce à nos solutions télécom innovantes et performantes.",
     details: [
       {
-        category: "Téléphonie fixe et mobile",
+        category: "Téléphonie d'entreprise",
         items: [
           "Téléphonie IP",
           "Trunk SIP",
           "Softphone",
-          "Forfait 4G et mobile",
-          "Opérateur télécom (fibre, SDSL…)",
+          "Téléphones et casques",
+          "Maintenance de la téléphonie",
         ],
       },
       {
         category: "Connectivité",
-        items: ["Interconnexion", "Accès à Internet", "Accès sans fil (Wi-Fi)"],
+        items: ["Interconnexion de sites", "Accès à internet (fibre, 4G)", "Accès sans fil (Wi-Fi)"],
       },
     ],
   },
@@ -199,7 +199,7 @@ function NosServices() {
                 {/* Badge */}
                 <div className="inline-flex items-center px-4 py-2 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-white/90">
                   <Headphones className="w-4 h-4 mr-2 text-emerald-400" />
-                  <span className="text-sm font-medium">Support technique instantané</span>
+                  <span className="text-sm font-medium">Support technique à distance</span>
                 </div>
 
                 {/* Title */}
@@ -224,9 +224,9 @@ function NosServices() {
                 <div className="grid grid-cols-2 gap-3">
                   {[
                     "Connexion sécurisée",
-                    "Support en temps réel",
-                    "Résolution rapide",
-                    "Expertise certifiée"
+                    "Avec votre accord",
+                    "Du lundi au vendredi",
+                    "Techniciens basés à Annecy"
                   ].map((feature, i) => (
                     <div key={i} className="flex items-center text-white/70">
                       <CheckCircle className="w-5 h-5 text-emerald-400 mr-2 flex-shrink-0" />

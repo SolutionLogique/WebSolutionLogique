@@ -45,7 +45,7 @@ function Metiers() {
         <div className="mx-auto mb-14 max-w-2xl text-center">
           <h2 className="mb-4 font-display text-h2 font-bold text-sand-900">Ce que nous faisons</h2>
           <p className="text-lg text-sand-600">
-            Un interlocuteur unique pour votre système d&apos;information, du poste de travail
+            Une seule entreprise pour votre système d&apos;information, du poste de travail
             et du serveur jusqu&apos;à l&apos;application sur mesure et au logiciel de gestion.
           </p>
         </div>

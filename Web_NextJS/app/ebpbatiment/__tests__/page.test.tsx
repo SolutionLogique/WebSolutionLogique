@@ -75,27 +75,28 @@ describe("Ebpbatiment Component", () => {
   describe("Cartes de logiciels", () => {
     test("devrait afficher les noms des logiciels EBP", () => {
       render(<Ebpbatiment />);
-      expect(screen.getByText('EBP Gestion Bâtiment')).toBeInTheDocument();
-      expect(screen.getByText('EBP Expert Bâtiment')).toBeInTheDocument();
+      expect(screen.getByText('EBP Bâtiment ACTIV')).toBeInTheDocument();
+      expect(screen.getByText('EBP Bâtiment ELITE')).toBeInTheDocument();
       expect(screen.getByText('EBP Bâtiment PRO')).toBeInTheDocument();
     });
 
     test("devrait afficher les sous-titres des logiciels", () => {
       render(<Ebpbatiment />);
-      expect(screen.getByText('La gestion de chantiers simplifiée')).toBeInTheDocument();
+      expect(screen.getByText('Du devis à la facture de situation')).toBeInTheDocument();
       expect(screen.getByText('L\'excellence pour les professionnels du BTP')).toBeInTheDocument();
-      expect(screen.getByText('Solution complète métré-devis-facture')).toBeInTheDocument();
+      expect(screen.getByText('Pour suivre ses chantiers et leur rentabilité')).toBeInTheDocument();
     });
 
     test("devrait afficher les niveaux des logiciels", () => {
       render(<Ebpbatiment />);
-      expect(screen.getAllByText('Professionnel')).toHaveLength(2);
+      expect(screen.getByText('Essentiel')).toBeInTheDocument();
+      expect(screen.getByText('Professionnel')).toBeInTheDocument();
       expect(screen.getByText('Expert')).toBeInTheDocument();
     });
 
-    test("devrait marquer EBP Expert Bâtiment comme populaire", () => {
+    test("devrait marquer EBP Bâtiment PRO comme populaire", () => {
       render(<Ebpbatiment />);
-      expect(screen.getByText('Plus populaire')).toBeInTheDocument();
+      expect(screen.getByText('Plus populaire').parentElement).toHaveTextContent('EBP Bâtiment PRO');
     });
 
     test("devrait afficher au moins une carte de logiciel", () => {
@@ -297,9 +298,9 @@ describe("Ebpbatiment Component", () => {
 
     test("devrait lister les fonctionnalités des logiciels", () => {
       render(<Ebpbatiment />);
-      expect(screen.getByText(/Devis et métrés BTP/)).toBeInTheDocument();
-      expect(screen.getByText(/Gestion des chantiers/)).toBeInTheDocument();
-      expect(screen.getByText(/Planning et ressources/)).toBeInTheDocument();
+      expect(screen.getByText(/Calcul de métrés/)).toBeInTheDocument();
+      expect(screen.getByText(/Planning des chantiers/)).toBeInTheDocument();
+      expect(screen.getByText(/Gestion des avenants/)).toBeInTheDocument();
     });
 
     test("devrait avoir des badges pour identifier les types de logiciels", () => {

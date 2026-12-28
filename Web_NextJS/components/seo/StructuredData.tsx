@@ -54,7 +54,7 @@ export const ORGANISATION = {
   "logo": `${SITE_URL}/assets/sli.webp`,
   "image": `${SITE_URL}/assets/solution.webp`,
   "description":
-    "Informatique des entreprises depuis plus de 30 ans en Haute-Savoie : maintenance sous contrat, matériel (postes, serveurs, réseau), sécurité, téléphonie IP, Microsoft 365, sauvegarde et télémaintenance, avec un interlocuteur local ; développement d'applications sur mesure, accompagnement IA et logiciels EBP.",
+    "Informatique des entreprises depuis plus de 30 ans en Haute-Savoie : maintenance sous contrat, matériel (postes, serveurs, réseau), sécurité, téléphonie IP, Microsoft 365, sauvegarde et télémaintenance, par une équipe locale ; développement d'applications sur mesure, accompagnement IA et logiciels EBP.",
   /* Domaines dans l'ordre des activites voulu par la direction le 29/10/2026
      (16:00) : la technique et le materiel d'abord, le coeur de l'offre ; le
      developpement et l'IA ensuite ; EBP en dernier. */
